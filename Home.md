@@ -9,16 +9,13 @@ The "core" is still in development, so developing user-facing features is not ye
 No releases will be signed during this stage.
 No GitHub releases will be created.
 
-The project will move to the next stage when:
-- The "Core tasks" project is completed
-- The rewrite is confirmed working on all target browsers
-- A sophisticated user-facing feature is built, tested, and ready
+See the progress of this stage in the Projects tab!
 
 ### Beta stage
 When this XKit rewrite moves to beta, it will use `0.x.x` manifest versions.
 At this stage, developing user-facing features will be the priority. The core may still need to be adapted to accommodate features at this stage.
 
-Releases will be signed during this stage, and will be distributed on GitHub without an automatic update mechanism.
+Releases will be signed during this stage and distributed as an experimental addon on AMO. Build ZIPs will be uploaded with each release for Chromium browsers.
 
 The project will move to the next stage when:
 - All currently available features from XKit 7 are rewritten and working
@@ -31,11 +28,3 @@ When this XKit rewrite is released, it will use `1.x.x` manifest versions. While
 At this stage, priorities will change as the situation changes, but should default to maintaining code quality and keeping up with any dependency changes.
 
 Releases will be published on target browsers' addon stores at this stage.
-
-The project will move to the next stage when:
-- Tumblr is shut down, or
-- The need for any browser extensions for Tumblr is removed, or
-- I, April Sylph, die, digitally or otherwise
-
-### Post-mortem
-This will probably never happen.
