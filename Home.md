@@ -4,7 +4,6 @@ Welcome to the XKit Rewritten wiki! Since the project is still in development, h
 
 ### Alpha stage
 This XKit rewrite is currently in alpha, denoted by the `0.0.x` manifest version.
-The "core" is still in development, so developing user-facing features is not yet on the table.
 
 No releases will be signed during this stage.
 No GitHub releases will be created.
