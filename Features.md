@@ -1,0 +1,172 @@
+# Features
+
+### *AccessKit*: Accessibility options for Tumblr
+
+This script is a collection of accessibility tweaks for the Tumblr dashboard. With all options disabled, it does nothing.
+
+Available preferences:
+- Toggle: **Pause GIFs until they are hovered over**
+- Toggle: **De-animate the "You're caught up" carousel**
+- Toggle: **Make links in posts blue**
+- Toggle: **Remove user-set colours from text in posts**
+- Toggle: **Remove user-set fonts from text in posts**
+
+### *Classic Search*: Go to tagged pages easily
+
+This script changes the behaviour of Tumblr's search bar to go to `/tagged/` pages by default, rather than `/search/`. It does not change the behaviour of the dropdown that appears when typing, or any of its items.
+
+Available preferences:
+- Toggle: **Open tagged pages in a new tab**
+
+### *CleanFeed*: Browse safely in public
+
+This script hides visual media (images and video) on posts until the media is hovered over.
+
+Available preferences:
+- Selection: **Hide media from**
+  - Option: **flagged blogs only** (default)
+  - Option: **all blogs**
+
+### *Condensed Reblogs*: Shorten the reblog trail
+
+This script hides parts of the reblog trail based on the options selected.
+
+Available preferences:
+- Toggle: **Trim leading items when the post has an addition** – Hides all but the addition's context (the second-to-last reblog addition) and the addition itself
+- Toggle: **Trim trailing items on all other posts** – Hides all reblog additions to only display the original post content
+
+### *Hide Avatars*
+
+This script makes user avatars invisible on a username basis.
+
+Available preferences:
+- Text field: **Usernames (comma-separated)**
+
+### *Mutual Checker*: See who follows you back
+
+This script adds an icon in front of the post author's username on posts if the user is both followed by you and follows your primary blog.
+
+### *Open In Tabs*: Open links and blogs in new tabs
+
+This script disables the on-dashboard blog view and instead opens all links that could even roughly be considered "external" in a new tab.
+
+### *Painter*: Add colour to your dashboard posts
+
+This script adds coloured borders to posts depending on the criteria the post fits.
+
+Available preferences:
+- Colour: **Own post colour**
+- Colour: **Original post colour**
+- Colour: **Reblogged post colour**
+- Colour: **Liked post colour**
+- Colour: **Tag highlighting colour**
+- Text field: **Tags to highlight (comma separated)**
+- Toggle: **Also highlight for tags on source posts**
+
+### *PostBlock*: Disappear all instances of a post
+
+This script adds a "Block this post" button to posts' meatball menus. Blocking a post will hide all instances of it, including reblogs, with no indication.
+
+Available preferences:
+- Embedded page: **Manage blocked posts** – Displays the number of posts you have blocked, and has a button for unblocking a single post (newest first)
+
+### *Quick Reblog*
+
+This script adds a small post form next to reblog buttons on posts, when the reblog button is hovered over.
+
+Available preferences:
+= Selection: **Popup position**
+  - Option: **Above reblog button**
+  - Option: **Below reblog button** (default)
+- Toggle: **Show the blog selector** – If disabled, always uses your primary blog
+- Toggle: **Show the comment field**
+- Toggle: **Enable integration with Quick Tags** – Shows tag bundle shortcuts using data from *Quick Tags*
+- Toggle: **Show the tags field** – If disabled, also hides tag bundle shortcuts
+- Toggle: **Remember which posts I've already reblogged** – If enabled, registers post IDs when reblogging posts and when seeing your own reblogged posts to display a green reblog button on
+- Selection: **Remember the last **
+  - Option: **100 posts** (default)
+  - Option: **1000 posts**
+  - Option: **10,000 posts**
+
+### *Quick Tags*: Add tags to posts easily
+
+This script adds a button to your posts which allows you to add bundles of tags in a single click, without opening the post editor. This script does not need to be enabled for *Quick Reblog* to use its data.
+
+Available preferences:
+- Embedded page: **Manage tag bundles** – Allows you to define, edit, and delete bundles of tags
+
+### *Seen Posts*: Dim the posts you've seen already
+
+This script remembers posts on the dashboard and adds a semi-transparent effect if the post has been seen before.
+
+Available preferences:
+- Toggle: **Only dim avatars on seen posts**
+
+### *Shorten Posts*: Limit the length of posts on your dash
+
+This script limits the amount of vertical space that posts can each take up, and adds an "Expand" button to the bottom of shortened posts.
+
+Available preferences:
+- Toggle: **Show tags on shortened posts**
+
+### *Show Originals*: Hide reblogged posts
+
+This script hides reblogged posts, with no indication that they were hidden.
+
+Available preferences:
+- Toggle: **Show reblogs with contributed content**
+
+### *Tag Tracking+*: Unread counts on tracked tags
+
+This script adds an unread count to tracked tags in the search bar dropdown. On `/tagged/` pages for tags you follow, it will remember the newest post it's seen and use that to determine if posts are unread, so it will be inaccurate if you are not using the "Recent" view.
+
+### *Timestamps*: See when a post was made
+
+This script adds short timestamps to post footers next to the post's note count, reminiscient of the [*Tumblr Official* theme](https://www.tumblr.com/theme/37310).
+
+Available preferences:
+- Toggle: **Show the year on current-year datestamps**
+- Toggle: **Show extra verbose timestamps in post headers**
+- Toggle: **Use ISO 8601 format for verbose timestamps**
+- Selection: **Reblog Timestamps**
+  - Option: **None**
+  - Option: **Only on original post** (default)
+  - Option: **On all reblog items**
+
+### *Tweaks*: Miscellaneous dashboard options
+
+This script, like *AccessKit*, is merely a collection of options. It does nothing if none of its preferences are enabled.
+
+Available preferences:
+- Toggle: **Use a slim layout for filtered posts**
+- Toggle: **Highlight contributed content on reblogs**
+- Toggle: **Make posts' mini-follow buttons more subtle**
+- Toggle: **Remove the coloured shadow from focused posts**
+- Toggle: **Hide my own posts on the dashboard**
+- Toggle: **Hide recommended blogs in the sidebar**
+- Toggle: **Hide the Tumblr Radar**
+- Toggle: **Hide the "Now, where were we?" button**
+
+### *Vanilla Audio*: Use the browser's controls for audio posts
+
+This script hides the play button on audio blocks in posts, and inserts a browser-native audio player underneath. The appearance of this player varies between browsers.
+
+Available preferences:
+- Selection: **Default Volume**
+  - Option: **Muted**
+  - Option: **25%**
+  - Option: **50%**
+  - Option: **75%**
+  - Option: **100%** (default)
+
+### *Vanilla Video*: Use the browser's controls for video posts
+
+This script hides Tumblr's video player and inserts a browser-native video player in its place, with controls shown and autoplay disabled. The appearance of this player varies between browsers.
+
+Available preferences:
+- Selection: **Default Volume**
+  - Option: **Muted**
+  - Option: **25%**
+  - Option: **50%**
+  - Option: **75%**
+  - Option: **100%** (default)
