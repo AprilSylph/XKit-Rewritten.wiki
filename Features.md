@@ -75,7 +75,7 @@ Available preferences:
 This script adds a small post form next to reblog buttons on posts, when the reblog button is hovered over.
 
 Available preferences:
-= Selection: **Popup position**
+- Selection: **Popup position**
   - Option: **Above reblog button**
   - Option: **Below reblog button** (default)
 - Toggle: **Show the blog selector** – If disabled, always uses your primary blog
@@ -83,7 +83,7 @@ Available preferences:
 - Toggle: **Enable integration with Quick Tags** – Shows tag bundle shortcuts using data from *Quick Tags*
 - Toggle: **Show the tags field** – If disabled, also hides tag bundle shortcuts
 - Toggle: **Remember which posts I've already reblogged** – If enabled, registers post IDs when reblogging posts and when seeing your own reblogged posts to display a green reblog button on
-- Selection: **Remember the last **
+- Selection: **Remember the last**
   - Option: **100 posts** (default)
   - Option: **1000 posts**
   - Option: **10,000 posts**
