@@ -1,4 +1,6 @@
-# Features
+XKit Rewritten is a bundled collection of scripts, none of which are enabled by default. This page details the behaviour of each one.
+
+---
 
 ### *AccessKit*: Accessibility options for Tumblr
 
