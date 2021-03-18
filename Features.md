@@ -144,6 +144,7 @@ Available preferences:
 - Toggle: **Highlight contributed content on reblogs**
 - Toggle: **Make posts' mini-follow buttons more subtle**
 - Toggle: **Remove the coloured shadow from focused posts**
+- Toggle: **Hide filtered posts entirely**
 - Toggle: **Hide my own posts on the dashboard**
 - Toggle: **Hide recommended blogs in the sidebar**
 - Toggle: **Hide the Tumblr Radar**
