@@ -116,7 +116,9 @@ Available preferences:
 This script hides reblogged posts, with no indication that they were hidden.
 
 Available preferences:
+- Toggle: **Show my own reblogs**
 - Toggle: **Show reblogs with contributed content**
+- Text field: **Blogs to show reblogs from (comma-separated)**
 
 ### *Tag Tracking+*: Unread counts on tracked tags
 
