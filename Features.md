@@ -84,7 +84,7 @@ Available preferences:
 - Toggle: **Show the comment field**
 - Toggle: **Enable integration with Quick Tags** – Shows tag bundle shortcuts using data from *Quick Tags*
 - Toggle: **Show the tags field** – If disabled, also hides tag bundle shortcuts
-- Toggle: **Remember which posts I've already reblogged** – If enabled, registers post IDs when reblogging posts and when seeing your own reblogged posts to display a green reblog button on
+- Toggle: **Remember which posts I've already reblogged** – If enabled, registers root post IDs when reblogging posts, and turns the reblog button green on every instance of those posts
 - Selection: **Remember the last**
   - Option: **100 posts** (default)
   - Option: **1000 posts**
