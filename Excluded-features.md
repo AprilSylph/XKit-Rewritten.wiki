@@ -1,5 +1,7 @@
 Some XKit 7 extensions will not be implemented as features in XKit Rewritten. Their titles, and the rationale to exclude them, are listed here.
 
+---
+
 ### *Anti-Capitalism*
 > Removes sponsored posts, vendor buttons, and other nonsense that wants your money.
 
