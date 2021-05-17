@@ -48,6 +48,16 @@ Available preferences:
 
 This script adds an icon in front of the post author's username on posts if the user is both followed by you and follows your primary blog.
 
+### *No Recommended*: Focus only on what you follow
+
+This script is a collection of options for removing recommended content. With all options disabled, it does nothing.
+
+Available preferences:
+- Toggle: **Hide recommended blogs between posts**
+- Toggle: **Hide recommended tags between posts**
+- Toggle: **Hide recommended blogs in the sidebar**
+- Toggle: **Hide the Tumblr Radar**
+
 ### *Open In Tabs*: Open links and blogs in new tabs
 
 This script disables the on-dashboard blog view and instead opens all links that could even roughly be considered "external" in a new tab.
@@ -139,7 +149,7 @@ Available preferences:
 
 ### *Tweaks*: Miscellaneous dashboard options
 
-This script, like *AccessKit*, is merely a collection of options. It does nothing if none of its preferences are enabled.
+This script is a collection of options which subtly change aspects of the Tumblr interface. It does nothing if none of its preferences are enabled.
 
 Available preferences:
 - Toggle: **Use a slim layout for filtered posts**
@@ -148,8 +158,6 @@ Available preferences:
 - Toggle: **Remove the coloured shadow from focused posts**
 - Toggle: **Hide filtered posts entirely**
 - Toggle: **Hide my own posts on the dashboard**
-- Toggle: **Hide recommended blogs in the sidebar**
-- Toggle: **Hide the Tumblr Radar**
 - Toggle: **Hide the "Now, where were we?" button**
 
 ### *Vanilla Audio*: Use the browser's controls for audio posts
