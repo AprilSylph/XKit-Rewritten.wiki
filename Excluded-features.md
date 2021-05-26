@@ -18,7 +18,7 @@ This XKit 7 extension allowed you to block posts based on the terms specified in
 ### *Blog Tracker*
 > Track people like tags
 
-This XKit 7 extension added a sidebar section to pages with a list of user-specified blogs, and an unread count on each one. Since the creation of this extension, Tumblr has added the ability to subscribe to blogs, which provides push notifications for new posts (on mobile) and creates a dedicated "[Your Blog Subscriptions](https://www.tumblr.com/timeline/blog_subscriptions)" timeline on the new web client. Additionally, it is possible to use an RSS reader client, such as [Mozilla Thunderbird](https://www.thunderbird.net/), to subscribe to public blogs' RSS feeds (available via adding `/rss` to the end of a Tumblr URL, e.g. `https://april.tumblr.com/rss`).
+This XKit 7 extension added a sidebar section to pages with a list of user-specified blogs, and an unread count on each one. Since the creation of this extension, Tumblr has added the ability to subscribe to blogs, which provides push notifications for new posts (on mobile) and creates a dedicated "[Your Blog Subscriptions](https://www.tumblr.com/timeline/blog_subscriptions)" timeline on the new web client. Alternatively, it is possible to use an RSS reader client, such as [Mozilla Thunderbird](https://www.thunderbird.net/), to subscribe to public blogs' RSS feeds (available via adding `/rss` to the end of a Tumblr URL, e.g. `https://april.tumblr.com/rss`).
 
 ### *Post Archiver*
 > Never lose a post again.
