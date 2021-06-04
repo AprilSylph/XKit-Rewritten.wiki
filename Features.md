@@ -58,6 +58,10 @@ Available preferences:
 - Toggle: **Hide recommended blogs in the sidebar**
 - Toggle: **Hide the Tumblr Radar**
 
+### *NotificationBlock*: Block a post's notifications
+
+This script adds a "NotificationBlock" button to posts' meatball menus. Blocking a post's notifications will hide all notifications for that post in your Activity page and dropdown, with no indication they were hidden. To unblock a post's notifications, use the "NotificationBlock" meatball menu button again.
+
 ### *Open In Tabs*: Open links and blogs in new tabs
 
 This script disables the on-dashboard blog view and instead opens all links that could even roughly be considered "external" in a new tab.
