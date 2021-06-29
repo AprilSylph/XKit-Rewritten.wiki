@@ -130,6 +130,12 @@ This script limits the amount of vertical space that posts can each take up, and
 
 Available preferences:
 - Toggle: **Show tags on shortened posts**
+- Selection: **Maximum post height**
+  - Option: **0.25x viewport height**
+  - Option: **0.5x viewport height**
+  - Option: **1x viewport height** (default)
+  - Option: **1.5x viewport height**
+  - Option: **2x viewport height**
 
 ### *Show Originals*: Hide reblogged posts
 
