@@ -44,6 +44,12 @@ This script makes user avatars invisible on a username basis.
 Available preferences:
 - Text field: **Usernames (comma-separated)**
 
+### *Mass Unliker*: Clear your likes
+
+This script adds a button to the sidebar which, when clicked, prompts you to clear your likes. If confirmed, all your likes will be fetched via the Tumblr API and then unliked one at a time, at a maximum rate of 1 per second.
+
+Because the fetch process is not perfect, this utility may have to be run multiple times to truly clear an account's likes. Additionally, due to how Tumblr counts likes, you may not end up with a like count of zero, even if your likes page becomes devoid of posts.
+
 ### *Mutual Checker*: See who follows you back
 
 This script adds an icon in front of the post author's username on posts if the user is both followed by you and follows your primary blog.
