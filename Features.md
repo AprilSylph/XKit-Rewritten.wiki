@@ -12,6 +12,7 @@ Available preferences:
 - Toggle: **Make links in posts blue**
 - Toggle: **Remove user-set colours from text in posts**
 - Toggle: **Remove user-set fonts from text in posts**
+- Toggle: **Show alt text as captions below images**
 
 ### *Classic Search*: Go to tagged pages easily
 
