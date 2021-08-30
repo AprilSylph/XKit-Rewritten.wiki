@@ -6,7 +6,15 @@ Install from AMO: [XKit Rewritten | addons.mozilla.org](https://addons.mozilla.o
 
 #### Chrome
 
-XKit Rewritten is not yet available for Chrome or derivative browsers (Edge, Opera, Brave, etc); you may load it via developer mode as detailed in the ["Getting started" developer document](https://github.com/AprilSylph/XKit-Rewritten/blob/master/docs/Chapter%202%20-%20Getting%20started.md#loading-the-project-into-the-browser) using the repository source code, but this is not recommended if you don't already know what you're doing.
+Install from the Chrome Web Store: [XKit Rewritten - Chrome Web Store](https://chrome.google.com/webstore/detail/xkit-rewritten/ehgbadgnkmeeldglkmnplolneidgpbcm)
+
+#### Edge
+
+For now, install from the Chrome Web Store. For more information, see https://support.microsoft.com/en-us/help/4538971/.
+
+#### Opera
+
+For now, install from the Chrome Web Store via [Install Chrome Extensions](https://addons.opera.com/en/extensions/details/install-chrome-extensions/).
 
 ---
 
