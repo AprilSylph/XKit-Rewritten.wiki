@@ -156,6 +156,12 @@ Available preferences:
   - Option: **Only on original post** (default)
   - Option: **On all reblog items**
 
+### *Trim Reblogs*: Remove old trail items
+
+This script adds a control button to your posts which allows removal of all reblog items up to the latest one. This is intended for long threads where only the immediate context for your addition is needed.
+
+Only NPF posts can be trimmed, meaning the root post must have been made with a modern editor. All posts made from the mobile Tumblr apps since ~2018 are NPF, as are all posts made with the [beta post editor on web](https://tumblr.zendesk.com/hc/en-us/articles/360010901913-Using-the-Neue-Post-Format#webnpf).
+
 ### *Tweaks*: Miscellaneous dashboard options
 
 This script is a collection of options which subtly change aspects of the Tumblr interface. It does nothing if none of its preferences are enabled.
