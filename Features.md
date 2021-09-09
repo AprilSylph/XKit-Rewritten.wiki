@@ -30,14 +30,6 @@ Available preferences:
   - Option: **flagged blogs only** (default)
   - Option: **all blogs**
 
-### *Condensed Reblogs*: Shorten the reblog trail
-
-This script hides parts of the reblog trail based on the options selected.
-
-Available preferences:
-- Toggle: **Trim leading items when the post has an addition** – Hides all but the addition's context (the second-to-last reblog addition) and the addition itself
-- Toggle: **Trim trailing items on all other posts** – Hides all reblog additions to only display the original post content
-
 ### *Hide Avatars*
 
 This script makes user avatars invisible on a username basis.
