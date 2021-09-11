@@ -4,7 +4,7 @@ Welcome to the XKit Rewritten user guide.
 
 This project started in July 2020 and entered Beta in March 2021.
 
-# FAQ
+## FAQ
 
 > **Do I need to remove New XKit to install XKit Rewritten?**
 
