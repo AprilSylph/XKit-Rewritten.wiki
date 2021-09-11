@@ -1,1 +1,1 @@
-This wiki has restricted editing to collaborators only. If you see any missing or unclear information, please [open a documentation issue](https://github.com/AprilSylph/XKit-Rewritten/issues/new?assignees=&labels=documentation&template=documentation-issue.md&title=).
+This wiki has restricted editing to collaborators only. If there is any missing or unclear information, please [open a documentation issue](https://github.com/AprilSylph/XKit-Rewritten/issues/new?assignees=&labels=documentation&template=documentation-issue.md&title=).
