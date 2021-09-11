@@ -2,7 +2,8 @@ XKit Rewritten is a bundled collection of scripts, none of which are enabled by 
 
 ---
 
-### *AccessKit*: Accessibility options for Tumblr
+### AccessKit
+> Accessibility options for Tumblr
 
 This script is a collection of accessibility tweaks for the Tumblr dashboard. With all options disabled, it does nothing.
 
@@ -14,14 +15,16 @@ Available preferences:
 - Toggle: **Remove user-set fonts from text in posts**
 - Toggle: **Show alt text as captions below images**
 
-### *Classic Search*: Go to tagged pages easily
+### Classic Search
+> Go to tagged pages easily
 
 This script changes the behaviour of Tumblr's search bar to go to `/tagged/` pages by default, rather than `/search/`. It does not change the behaviour of the dropdown that appears when typing, or any of its items.
 
 Available preferences:
 - Toggle: **Open tagged pages in a new tab**
 
-### *CleanFeed*: Browse safely in public
+### CleanFeed
+> Browse safely in public
 
 This script hides visual media (images and video) on posts until the media is hovered over.
 
@@ -30,24 +33,27 @@ Available preferences:
   - Option: **flagged blogs only** (default)
   - Option: **all blogs**
 
-### *Hide Avatars*
+### Hide Avatars
 
 This script makes user avatars invisible on a username basis.
 
 Available preferences:
 - Text field: **Usernames (comma-separated)**
 
-### *Mass Unliker*: Clear your likes
+### Mass Unliker
+> Clear your likes
 
 This script adds a button to the sidebar which, when clicked, prompts you to clear your likes. If confirmed, all your likes will be fetched via the Tumblr API and then unliked one at a time, at a maximum rate of 1 per second.
 
 Because the fetch process is not perfect, this utility may have to be run multiple times to truly clear an account's likes. Additionally, due to how Tumblr counts likes, you may not end up with a like count of zero, even if your likes page becomes devoid of posts.
 
-### *Mutual Checker*: See who follows you back
+### Mutual Checker
+> See who follows you back
 
 This script adds an icon in front of the post author's username on posts if the user is both followed by you and follows your primary blog.
 
-### *No Recommended*: Focus only on what you follow
+### No Recommended
+> Focus only on what you follow
 
 This script is a collection of options for removing recommended content. With all options disabled, it does nothing.
 
@@ -57,15 +63,18 @@ Available preferences:
 - Toggle: **Hide recommended blogs in the sidebar**
 - Toggle: **Hide the Tumblr Radar**
 
-### *NotificationBlock*: Block a post's notifications
+### NotificationBlock
+> Block a post's notifications
 
 This script adds a "Block notifications" button to your posts' meatball menus. Blocking a post's notifications will hide all notifications for that post in your Activity page and dropdown, with no indication they were hidden. To unblock a post's notifications, find the post again and use the "Unblock notifications" meatball menu button.
 
-### *Open In Tabs*: Open links and blogs in new tabs
+### Open In Tabs
+> Open links and blogs in new tabs
 
 This script disables the on-dashboard blog view and instead opens all links that could even roughly be considered "external" in a new tab.
 
-### *Painter*: Add colour to your dashboard posts
+### Painter
+> Add colour to your dashboard posts
 
 This script adds coloured borders to posts depending on the criteria the post fits.
 
@@ -78,14 +87,15 @@ Available preferences:
 - Text field: **Tags to highlight (comma separated)**
 - Toggle: **Also highlight for tags on source posts**
 
-### *PostBlock*: Disappear all instances of a post
+### PostBlock
+> Disappear all instances of a post
 
 This script adds a "Block this post" button to posts' meatball menus. Blocking a post will hide all instances of it, including reblogs, with no indication.
 
 Available preferences:
 - Embedded page: **Manage blocked posts** – Displays the number of posts you have blocked, and has a button for unblocking a single post (newest first)
 
-### *Quick Reblog*
+### Quick Reblog
 
 This script adds a small post form next to reblog buttons on posts, when the reblog button is hovered over.
 
@@ -103,21 +113,24 @@ Available preferences:
   - Option: **1000 posts**
   - Option: **10,000 posts**
 
-### *Quick Tags*: Add tags to posts easily
+### Quick Tags
+> Add tags to posts easily
 
 This script adds a button to your posts which allows you to add bundles of tags in a single click, without opening the post editor. This script does not need to be enabled for *Quick Reblog* to use its data.
 
 Available preferences:
 - Embedded page: **Manage tag bundles** – Allows you to define, edit, and delete bundles of tags
 
-### *Seen Posts*: Dim the posts you've seen already
+### Seen Posts
+> Dim the posts you've seen already
 
 This script remembers posts on the dashboard and adds a semi-transparent effect if the post has been seen before.
 
 Available preferences:
 - Toggle: **Only dim avatars on seen posts**
 
-### *Shorten Posts*: Limit the length of posts on your dash
+### Shorten Posts
+> Limit the length of posts on your dash
 
 This script limits the amount of vertical space that posts can each take up, and adds an "Expand" button to the bottom of shortened posts.
 
@@ -130,7 +143,8 @@ Available preferences:
   - Option: **1.5x viewport height**
   - Option: **2x viewport height**
 
-### *Show Originals*: Hide reblogged posts
+### Show Originals
+> Hide reblogged posts
 
 This script hides reblogged posts, with no indication that they were hidden.
 
@@ -139,11 +153,13 @@ Available preferences:
 - Toggle: **Show reblogs with contributed content**
 - Text field: **Blogs to show reblogs from (comma-separated)**
 
-### *Tag Tracking+*: Unread counts on tracked tags
+### Tag Tracking+
+> Unread counts on tracked tags
 
 This script adds an unread count to tracked tags in the search bar dropdown. On `/tagged/` pages for tags you follow, it will remember the newest post it's seen and use that to determine if posts are unread, so it will be inaccurate if you are not using the "Recent" view.
 
-### *Timestamps*: See when a post was made
+### Timestamps
+> See when a post was made
 
 This script adds short timestamps to post footers next to the post's note count, reminiscient of the [*Tumblr Official* theme](https://www.tumblr.com/theme/37310).
 
@@ -156,13 +172,15 @@ Available preferences:
   - Option: **Only on original post** (default)
   - Option: **On all reblog items**
 
-### *Trim Reblogs*: Remove old trail items
+### Trim Reblogs
+> Remove old trail items
 
 This script adds a control button to your posts which allows removal of all reblog items up to the latest one. This is intended for long threads where only the immediate context for your addition is needed.
 
 Only NPF posts can be trimmed, meaning the root post must have been made with a modern editor. All posts made from the mobile Tumblr apps since ~2018 are NPF, as are all posts made with the [beta post editor on web](https://tumblr.zendesk.com/hc/en-us/articles/360010901913-Using-the-Neue-Post-Format#webnpf).
 
-### *Tweaks*: Miscellaneous dashboard options
+### Tweaks
+> Miscellaneous dashboard options
 
 This script is a collection of options which subtly change aspects of the Tumblr interface. It does nothing if none of its preferences are enabled.
 
@@ -175,7 +193,8 @@ Available preferences:
 - Toggle: **Hide my own posts on the dashboard**
 - Toggle: **Hide the "Now, where were we?" button**
 
-### *Vanilla Audio*: Use the browser's controls for audio posts
+### Vanilla Audio
+> Use the browser's controls for audio posts
 
 This script hides the play button on audio blocks in posts, and inserts a browser-native audio player underneath. The appearance of this player varies between browsers.
 
@@ -187,7 +206,8 @@ Available preferences:
   - Option: **75%**
   - Option: **100%** (default)
 
-### *Vanilla Video*: Use the browser's controls for video posts
+### Vanilla Video
+> Use the browser's controls for video posts
 
 This script hides Tumblr's video player and inserts a browser-native video player in its place, with controls shown and autoplay disabled. The appearance of this player varies between browsers.
 
