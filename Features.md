@@ -104,6 +104,7 @@ Available preferences:
   - Option: **Above reblog button**
   - Option: **Below reblog button** (default)
 - Toggle: **Show the blog selector** – If disabled, always uses your primary blog
+- Toggle: **Remember the last selected blog in the popup**
 - Toggle: **Show the comment field**
 - Toggle: **Enable integration with Quick Tags** – Shows tag bundle shortcuts using data from *Quick Tags*
 - Toggle: **Show the tags field** – If disabled, also hides tag bundle shortcuts
