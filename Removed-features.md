@@ -2,14 +2,17 @@ Some scripts have been moved elsewhere, or removed for being obsolete.
 
 ---
 
-### *Audio Downloader*: Download Tumblr-hosted audio
+### Audio Downloader
+> Download Tumblr-hosted audio
 
 This script added a download button underneath audio blocks to download the audio file. It was removed with the introduction of *Vanilla Audio*, since browser-native audio controls in Firefox and Chromium allow downloading.
 
-### *Disable GIFs*: Pause GIFs until you hover over them
+### Disable GIFs
+> Pause GIFs until you hover over them
 
-This script's behaviour has been moved to an option in *AccessKit*.
+This script's behaviour has been moved to an option in AccessKit.
 
-### *Old Blue*: True low-contrast classic
+### Old Blue
+> True low-contrast classic
 
 This script would override Tumblr's palette to resemble the colour scheme used prior to the January 2019 accessibility update. This palette is now included in the separate addon [Palettes for Tumblr](https://github.com/AprilSylph/Palettes-for-Tumblr#readme).
