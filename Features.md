@@ -191,8 +191,10 @@ Available preferences:
 - Toggle: **Highlight contributed content on reblogs**
 - Toggle: **Make posts' mini-follow buttons more subtle**
 - Toggle: **Remove the coloured shadow from focused posts**
+- Toggle: **Remove sticky effect from post avatars**
 - Toggle: **Hide filtered posts entirely**
 - Toggle: **Hide my own posts on the dashboard**
+- Toggle: **Hide my follower count where possible**
 - Toggle: **Hide the "Now, where were we?" button**
 
 ## Vanilla Audio
