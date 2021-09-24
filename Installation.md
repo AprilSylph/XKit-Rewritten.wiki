@@ -1,30 +1,30 @@
-### On desktop devices
+## On desktop devices
 
-#### Firefox
+### Firefox
 
 Install from AMO: [XKit Rewritten | addons.mozilla.org](https://addons.mozilla.org/addon/xkit-rewritten/)
 
-#### Chrome
+### Chrome
 
 Install from the Chrome Web Store: [XKit Rewritten - Chrome Web Store](https://chrome.google.com/webstore/detail/xkit-rewritten/ehgbadgnkmeeldglkmnplolneidgpbcm)
 
-#### Edge
+### Edge
 
 For now, install from the Chrome Web Store. For more information, see https://support.microsoft.com/en-us/help/4538971/.
 
-#### Opera
+### Opera
 
 For now, install from the Chrome Web Store via [Install Chrome Extensions](https://addons.opera.com/en/extensions/details/install-chrome-extensions/).
 
 ---
 
-### On mobile devices
+## On mobile devices
 
-#### iOS
+### iOS
 
 iOS does not support browser extensions.
 
-#### Android
+### Android
 
 Currently, the only available method is to use Firefox for Android Nightly; see [this post on blog.mozilla.org](https://blog.mozilla.org/addons/2020/09/29/expanded-extension-support-in-firefox-for-android-nightly/) for instructions on setting up a custom add-on collection.
 
