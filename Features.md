@@ -10,6 +10,7 @@ This script is a collection of accessibility tweaks for the Tumblr dashboard. Wi
 Available preferences:
 - Toggle: **Pause GIFs until they are hovered over**
 - Toggle: **De-animate the "You're caught up" carousel**
+- Toggle: **Disable layout element animations**
 - Toggle: **Make links in posts blue**
 - Toggle: **Remove user-set colours from text in posts**
 - Toggle: **Remove user-set fonts from text in posts**
