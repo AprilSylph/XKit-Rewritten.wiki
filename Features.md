@@ -48,6 +48,11 @@ This script adds a button to the sidebar which, when clicked, prompts you to cle
 
 Because the fetch process is not perfect, this utility may have to be run multiple times to truly clear an account's likes. Additionally, due to how Tumblr counts likes, you may not end up with a like count of zero, even if your likes page becomes devoid of posts.
 
+## Mirror Posts
+> Back up posts to public archives
+
+This script adds a "Mirror this post" button to posts' meatball menus. Clicking it will open a modal which allows you to choose between backing the post up via archive.today or the WayBack Machine.
+
 ## Mutual Checker
 > See who follows you back
 
