@@ -9,7 +9,7 @@ This XKit 7 extension contained some cosmetic filters specific to blocking ads o
 
 If cosmetic filtering is failing, [open an issue in EasyList](https://github.com/easylist/easylist/issues/new).
 
-Check out [this gist](https://gist.github.com/AprilSylph/275bf9ba829fd5f3bdfb632f549b81da) for a script which will output EasyList-syntaxed cosmetic filters.
+Check out [this gist](https://gist.github.com/AprilSylph/275bf9ba829fd5f3bdfb632f549b81da) for a script which will output EasyList-compatible cosmetic filters.
 
 ## Blacklist
 > Clean your dash
