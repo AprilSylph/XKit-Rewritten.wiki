@@ -20,10 +20,6 @@ For now, install from the Chrome Web Store via [Install Chrome Extensions](https
 
 ## On mobile devices
 
-### iOS
-
-iOS does not support browser extensions.
-
 ### Android
 
 Currently, the only available method is to use Firefox for Android Nightly; see [this post on blog.mozilla.org](https://blog.mozilla.org/addons/2020/09/29/expanded-extension-support-in-firefox-for-android-nightly/) for instructions on setting up a custom add-on collection.
