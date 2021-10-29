@@ -8,4 +8,4 @@ This project started in July 2020 and entered Beta in March 2021.
 
 > **Do I need to remove New XKit to install XKit Rewritten?**
 
-No, you don't! The two should not conflict. If running them at the same time causes any problems, please [file a bug report](https://github.com/AprilSylph/XKit-Rewritten/issues/new?assignees=&labels=bug&template=bug_report.md&title=) for it. That said, running New XKit features while also running their XKit Rewritten counterparts is not recommended for performance reasons.
+No, you don't! The two should not conflict. If running them at the same time causes any problems, please [file a bug report](https://github.com/AprilSylph/XKit-Rewritten/issues/new?labels=bug&template=bug_report.yml) for it. That said, running New XKit features while also running their XKit Rewritten counterparts is not recommended for performance reasons.
