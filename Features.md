@@ -16,6 +16,11 @@ Available preferences:
 - Toggle: **Remove user-set fonts from text in posts**
 - Toggle: **Show alt text as captions below images**
 
+## Anti-Capitalism
+> Hide advertisement containers
+
+This script hides ad containers and the "Sponsored" section in the sidebar. While it *hides* ads, it does not *block* anything; it is intended to be complimentary to a wide-spectrum blocker such as [uBlock Origin](https://github.com/gorhill/ublock#readme).
+
 ## Classic Search
 > Go to tagged pages easily
 
