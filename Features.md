@@ -206,9 +206,9 @@ Available preferences:
 - Toggle: **Use a slim layout for filtered posts**
 - Toggle: **Highlight contributed content on reblogs**
 - Toggle: **Turn "You're caught up" into a separating line**
-- Toggle: **Make posts' mini-follow buttons more subtle**
 - Toggle: **Remove the coloured shadow from focused posts**
 - Toggle: **Remove sticky effect from post avatars**
+- Toggle: **Hide mini-follow buttons on posts**
 - Toggle: **Hide filtered posts entirely**
 - Toggle: **Hide my own posts on the dashboard**
 - Toggle: **Hide my follower count where possible**
