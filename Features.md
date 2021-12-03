@@ -69,6 +69,7 @@ This script adds an icon in front of the post author's username on posts if the 
 This script is a collection of options for removing recommended content. With all options disabled, it does nothing.
 
 Available preferences:
+- Toggle: **Hide the answertime banner**
 - Toggle: **Hide recommended blogs between posts**
 - Toggle: **Hide recommended tags between posts**
 - Toggle: **Hide recommended blogs in the sidebar**
