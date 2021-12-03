@@ -2,15 +2,6 @@ Some XKit 7 extensions will not be implemented as features in XKit Rewritten. Th
 
 ---
 
-## Anti-Capitalism
-> Removes sponsored posts, vendor buttons, and other nonsense that wants your money.
-
-This XKit 7 extension contained some cosmetic filters specific to blocking ads on Tumblr. However, not only is cosmetic adblocking provided by other browser addons, it is insufficient; blocking ads is done most efficiently by a wide-spectrum blocker such as [uBlock Origin](https://github.com/gorhill/uBlock).
-
-If cosmetic filtering is failing, [open an issue in EasyList](https://github.com/easylist/easylist/issues/new).
-
-Check out [this gist](https://gist.github.com/AprilSylph/275bf9ba829fd5f3bdfb632f549b81da) for a script which will output EasyList-compatible cosmetic filters.
-
 ## Blacklist
 > Clean your dash
 
