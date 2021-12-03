@@ -98,6 +98,11 @@ Available preferences:
 - Text field: **Tags to highlight (comma separated)**
 - Toggle: **Also highlight for tags on source posts**
 
+## Panorama
+> Widescreen dashboard
+
+This script changes the layout of the Tumblr web interface to fill all available horizontal space. It only takes effect on the site's desktop layout.
+
 ## PostBlock
 > Disappear all instances of a post
 
