@@ -136,9 +136,16 @@ Available preferences:
 ## Quick Tags
 > Add tags to posts easily
 
-This script adds a button to your posts which allows you to add bundles of tags in a single click, without opening the post editor. This script does not need to be enabled for *Quick Reblog* to use its data. The button is also available in the new post and reblog forms if you have the beta post editor enabled.
+This script adds a button to your posts and the post editor which allows you to add bundles of tags in a single click.
+
+This script requires the beta post editor to be enabled for all its features to function.
+
+This script does not need to be enabled for *Quick Reblog* to use its data.
 
 Available preferences:
+- Text field: **Original post tag** - Set a tag to automatically add when creating a new post
+- Text field: **Answer tag** - Set a tag to automatically add when answering an ask
+- Toggle: **Automatically tag asker when answering**
 - Embedded page: **Manage tag bundles** – Allows you to define, edit, and delete bundles of tags
 
 ## Seen Posts
