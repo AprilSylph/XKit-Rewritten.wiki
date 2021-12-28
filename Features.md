@@ -38,6 +38,7 @@ Available preferences:
 - Selection: **Hide media from**
   - Option: **flagged blogs only** (default)
   - Option: **all blogs**
+- Text field: **Treat these blogs as flagged (comma-separated)**
 
 ## Hide Avatars
 
