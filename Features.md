@@ -73,6 +73,7 @@ Available preferences:
 - Toggle: **Hide the answertime banner**
 - Toggle: **Hide recommended blogs between posts**
 - Toggle: **Hide recommended tags between posts**
+- Toggle: **Hide related posts in the photo lightbox**
 - Toggle: **Hide recommended blogs in the sidebar**
 - Toggle: **Hide the Tumblr Radar**
 
