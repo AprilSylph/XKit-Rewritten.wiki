@@ -190,6 +190,8 @@ This script adds an unread count to tracked tags in the search bar dropdown. On 
 ## Timestamps
 > See when a post was made
 
+**NOTE**: This feature is superceded by Tumblr's own "show timestamps on posts, reblogs, and notes" option, available in your [Dashboard Settings](https://www.tumblr.com/settings/dashboard). It may be removed in the future.
+
 This script adds short timestamps to post footers next to the post's note count, reminiscient of the [*Tumblr Official* theme](https://www.tumblr.com/theme/37310).
 
 Available preferences:
