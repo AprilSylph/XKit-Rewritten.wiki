@@ -15,6 +15,9 @@ Available preferences:
 - Toggle: **Remove user-set colours from text in posts**
 - Toggle: **Remove user-set fonts from text in posts**
 - Toggle: **Show alt text as captions below images**
+- Selection: **Alt text mode**
+  - Option: **Show all alt text** (default)
+  - Option: **Only show image descriptions**
 
 ## Anti-Capitalism
 > Hide advertisement containers
