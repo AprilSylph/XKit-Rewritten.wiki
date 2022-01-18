@@ -40,6 +40,15 @@ Available preferences:
   - Option: **all blogs**
 - Text field: **Treat these blogs as flagged (comma-separated)**
 
+## Collapsed Queue
+> Shorten posts in your queue
+
+This script limits the height of posts on queue pages - making the post content scrollable - to make it easier to rearrange the queue post order.
+
+Available preferences:
+- Toggle: **Run on the queue page**
+- Toggle: **Run on the drafts page**
+
 ## Hide Avatars
 
 This script makes user avatars invisible on a username basis.
