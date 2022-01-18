@@ -121,7 +121,7 @@ This script changes the layout of the Tumblr web interface to fill all available
 This script adds a "Block this post" button to posts' meatball menus. Blocking a post will hide all instances of it, including reblogs, with no indication.
 
 Available preferences:
-- Embedded page: **Manage blocked posts** – Displays the number of posts you have blocked, and has a button for unblocking a single post (newest first)
+- Embedded page: **Manage blocked posts** – Displays your blocked post IDs (listed oldest-first) with per-ID unblock buttons.
 
 ## Quick Reblog
 
