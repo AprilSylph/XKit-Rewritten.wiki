@@ -81,7 +81,10 @@ This script adds an icon in front of the post author's username on posts if the 
 
 This script is a collection of options for removing recommended content. With all options disabled, it does nothing.
 
+To hide posts from your followed tags, disable "Include followed tag posts" in your [dashboard settings](https://www.tumblr.com/settings/dashboard).
+
 Available preferences:
+- Toggle: **Hide recommended posts on the dashboard**
 - Toggle: **Hide the answertime banner**
 - Toggle: **Hide recommended blogs between posts**
 - Toggle: **Hide recommended tags between posts**
