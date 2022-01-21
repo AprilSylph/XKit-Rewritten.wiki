@@ -165,6 +165,11 @@ Available preferences:
 - Toggle: **Automatically tag asker when answering**
 - Embedded page: **Manage tag bundles** – Allows you to define, edit, and delete bundles of tags
 
+## Scroll to Bottom
+> Load ALL the posts!
+
+This script adds a reverse version of Tumblr's scroll to top button. Clicking it will scroll the page down until there are no more posts to load, making it easy to load all posts on queue and drafts pages, provided endless scrolling is enabled.
+
 ## Seen Posts
 > Dim the posts you've seen already
 
@@ -201,6 +206,15 @@ Available preferences:
 > Unread counts on tracked tags
 
 This script adds an unread count to tracked tags in the search bar dropdown. On `/tagged/` pages for tags you follow, it will remember the newest post it's seen and use that to determine if posts are unread, so it will be inaccurate if you are not using the "Recent" view.
+
+## TimeFormat
+> Reformat native timestamps
+
+This script allows you to apply [Moment.js formatting](https://momentjs.com/docs/#/displaying/format/) to Tumblr's timestamps on posts, reblogs, and notes. You can enable Tumblr's timestamps in your [dashboard settings](https://www.tumblr.com/settings/dashboard).
+
+Available preferences:
+- Text field: **Format** - Moment.js formatting syntax. Uses ISO 8601 format if set to nothing.
+- Toggle: **Append relative time**
 
 ## Timestamps
 > See when a post was made
