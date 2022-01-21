@@ -247,6 +247,7 @@ Only NPF posts can be successfully trimmed, meaning the root post must have been
 This script is a collection of options which subtly change aspects of the Tumblr interface. It does nothing if none of its preferences are enabled.
 
 Available preferences:
+- Toggle: **Attempt to revert the post footer redesign**
 - Toggle: **Use a slim layout for filtered posts**
 - Toggle: **Highlight contributed content on reblogs**
 - Toggle: **Turn "You're caught up" into a separating line**
