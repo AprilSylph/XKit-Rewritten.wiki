@@ -1,7 +1,7 @@
 Welcome to the XKit Rewritten user guide.
 
-**XKit Rewritten** is a browser extension which adds extra features to Tumblr's new React-based web client (codename: "Redpop"), which launched in April 2020. It is the successor to XKit 7 ("XKit"/"New XKit"), a userscript framework primarily designed to target Tumblr's previous web interface.
-
+**XKit Rewritten** is a browser extension which adds extra features to Tumblr's new React-based web client (codename: "Redpop"), which launched in April 2020. It is the successor to XKit 7 ("XKit"/"New XKit"), a userscript framework designed to target Tumblr's previous web interface (codename: "Prima").
+ 
 This project started in July 2020 and entered Beta in March 2021.
 
 ## Frequently asked questions
