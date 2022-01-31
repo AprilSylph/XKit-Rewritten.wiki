@@ -191,6 +191,7 @@ Available preferences:
   - Option: **1x viewport height** (default)
   - Option: **1.5x viewport height**
   - Option: **2x viewport height**
+  - Option: **4x viewport height**
 
 ## Show Originals
 > Hide reblogged posts
