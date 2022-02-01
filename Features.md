@@ -249,6 +249,7 @@ This script is a collection of options which subtly change aspects of the Tumblr
 
 Available preferences:
 - Toggle: **Attempt to revert the post footer redesign**
+- Toggle: **Hide the note type badges next to the note count**
 - Toggle: **Use a slim layout for filtered posts**
 - Toggle: **Highlight contributed content on reblogs**
 - Toggle: **Turn "You're caught up" into a separating line**
