@@ -234,9 +234,9 @@ Available preferences:
   - Option: **On all reblog items**
 
 ## Trim Reblogs
-> Remove old trail items
+> Cut long threads down to size
 
-This script adds a control button to your posts which allows removal of all reblog items up to the latest one. This is intended for long threads where only the immediate context for your addition is needed.
+This script adds a control button to your posts which allows removal of all reblog trail items up to the latest one. This is intended for long threads where only the immediate context for your addition is needed.
 
 If the post has less than two reblog items on it, the button will not appear. This means you can't trim posts if they were reblogged directly from the root post, or from a reblog affected by XKit 7's Editable Reblogs.
 
