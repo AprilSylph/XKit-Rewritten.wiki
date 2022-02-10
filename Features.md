@@ -203,6 +203,9 @@ Available preferences:
 - Toggle: **Show my own reblogs**
 - Toggle: **Show reblogs with contributed content**
 - Text field: **Blogs to show reblogs from (comma-separated)**
+- Toggle: **Run on the dashboard**
+- Toggle: **Run on the blog view drawer**
+- Toggle: **Run in "Your Blog Subscriptions"**
 
 ## Tag Tracking+
 > Unread counts on followed tags
