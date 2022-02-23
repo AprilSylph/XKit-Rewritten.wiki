@@ -95,7 +95,7 @@ Available preferences:
 ## NotificationBlock
 > Block a post's notifications
 
-This script adds a "Block notifications" button to your posts' meatball menus. Blocking a post's notifications will hide all notifications for that post in your Activity page and dropdown, with no indication they were hidden. To unblock a post's notifications, find the post again and use the "Unblock notifications" meatball menu button.
+This script adds a "Block notifications" button to your posts' meatball menus. Blocking a post's notifications will hide all notifications for all instances of that post on your activity page, with no indication they were hidden. To unblock a post's notifications, find the post again and use the "Unblock notifications" meatball menu button.
 
 ## Open In Tabs
 > Open links and blogs in new tabs
