@@ -22,7 +22,7 @@ Available preferences:
 ## Anti-Capitalism
 > Hide advertisement containers
 
-This script hides ad containers and the "Sponsored" section in the sidebar. While it *hides* ads, it does not *block* anything; it is intended to be complimentary to a wide-spectrum blocker such as [uBlock Origin](https://github.com/gorhill/ublock#readme).
+This script hides ad containers and the "Sponsored" section in the sidebar. While it *hides* ads, it does not *block* anything; it is intended to be complimentary to [Tumblr Ad-Free Browsing](https://www.tumblr.com/settings/ad-free-browsing) or a wide-spectrum blocker such as [uBlock Origin](https://github.com/gorhill/ublock#readme).
 
 ## Classic Search
 > Go to tagged pages easily
