@@ -242,7 +242,7 @@ Available preferences:
 
 This script adds a control button to your posts which allows removal of all reblog trail items up to the latest one. This is intended for long threads where only the immediate context for your addition is needed.
 
-If the post has less than two reblog items on it, the button will not appear. This means you can't trim posts if they were reblogged directly from the root post, or from a reblog affected by XKit 7's Editable Reblogs.
+If the post has less than two reblog items on it, the button will not appear. This means you can't trim posts if they were reblogged directly from the root post, or from a reblog affected by New XKit's Editable Reblogs.
 
 Only NPF posts can be successfully trimmed, meaning the root post must have been made with a modern editor. All posts made from the mobile Tumblr apps since ~2018 are NPF, as are all posts made with the [beta post editor on web](https://tumblr.zendesk.com/hc/en-us/articles/360010901913-Using-the-Neue-Post-Format#webnpf).
 
