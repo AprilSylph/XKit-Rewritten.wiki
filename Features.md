@@ -195,17 +195,14 @@ Available preferences:
   - Option: **4x viewport height**
 
 ## Show Originals
-> Hide reblogged posts
+> Hide reblogged posts by default
 
-This script hides reblogged posts, with no indication that they were hidden.
+This script adds controls to the top of the dashboard, the blog subscriptions timeline, and blog views which allow you to switch between viewing all posts or only original posts.
 
 Available preferences:
-- Toggle: **Show my own reblogs**
-- Toggle: **Show reblogs with contributed content**
-- Text field: **Blogs to show reblogs from (comma-separated)**
-- Toggle: **Run on the dashboard**
-- Toggle: **Run on the blog view drawer**
-- Toggle: **Run in "Your Blog Subscriptions"**
+- Toggle: **Always show my own reblogs**
+- Toggle: **Always show reblogs with contributed content**
+- Text field: **Always show reblogs from these blogs (comma-separated)**
 
 ## Tag Tracking+
 > Unread counts on followed tags
