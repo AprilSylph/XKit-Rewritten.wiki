@@ -204,13 +204,24 @@ Available preferences:
 - Toggle: **Always show reblogs with contributed content**
 - Text field: **Always show reblogs from these blogs (comma-separated)**
 
+## Tag Replacer
+> Replace old tags in bulk
+
+This script adds a button to the sidebar which, when clicked, prompts you to replace a tag on a given blog.
+
+Only one tag can be replaced at a time. Any commas in the "remove this tag" field will be ignored.
+
+You can specify zero, one, or more tags to replace the tag with. It is possible to replace a tag with itself. You'll be given a summary of what will happen before you give the final confirmation.
+
+Once confirmed, all public published posts on the selected blog with the given tag will be fetched. Then, they will be processed in batches of 100 via the Mass Post Editor API. Since adding tags and deleting tags cannot be done simultaneously this way, replacing a tag will process the batch twice: first to add new tags, then to delete old tags.
+
 ## Tag Tracking+
 > Unread counts on followed tags
 
 This script adds an unread count to tracked tags in the search bar dropdown. On `/tagged/` pages for tags you follow, it will remember the newest post it's seen and use that to determine if posts are unread, so it will be inaccurate if you are not using the "Recent" view.
 
 ## TimeFormat
-> Reformat native timestamps
+> Reformat Tumblr's timestamps
 
 This script allows you to apply [Moment.js formatting](https://momentjs.com/docs/#/displaying/format/) to Tumblr's timestamps on posts, reblogs, and notes. You can enable Tumblr's timestamps in your [dashboard settings](https://www.tumblr.com/settings/dashboard).
 
