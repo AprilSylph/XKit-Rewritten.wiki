@@ -166,6 +166,16 @@ Available preferences:
 - Toggle: **Automatically tag asker when answering**
 - Embedded page: **Manage tag bundles** – Allows you to define, edit, and delete bundles of tags
 
+## Quote Replies
+> Reply to replies from the Activity page
+
+This script adds a button to each reply notification on your activity pages. When clicked, it will draft a new post quoting that reply.
+
+If you allow pop-ups from Tumblr, this will automatically open a new tab to your drafts page, then open the post editor for the new draft. Otherwise, there will simply be a notification stating that the draft was created.
+
+Available preferences:
+- Toggle: **Automatically tag the quoted user**
+
 ## Scroll to Bottom
 > Load ALL the posts!
 
