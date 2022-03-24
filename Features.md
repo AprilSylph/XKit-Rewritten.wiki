@@ -59,6 +59,15 @@ This script makes user avatars invisible on a username basis.
 Available preferences:
 - Text field: **Usernames (comma-separated)**
 
+## Mass Deleter
+> Delete drafts or clear your queue
+
+This script adds a button to the sidebar on your blogs' drafts and queue pages.
+
+On drafts pages, clicking the button will prompt you to enter a date to delete drafts up to. Once confirmed, all drafts on that blog will be gathered, and qualifying drafts will then be deleted in batches of 100.
+
+On queue pages, clicking the button will ask to confirm that you want to clear your queue. If confirmed, all queued posts on that blog will be gathered, and then deleted in batches of 100. While scheduled posts do appear on the queue page, they are ignored.
+
 ## Mass Unliker
 > Clear your likes
 
