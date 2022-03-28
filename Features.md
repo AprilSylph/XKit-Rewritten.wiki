@@ -59,6 +59,11 @@ This script makes user avatars invisible on a username basis.
 Available preferences:
 - Text field: **Usernames (comma-separated)**
 
+## Limit Checker
+> Check post limit and more
+
+This script adds a button to the sidebar which, when clicked, will fetch your account's action limit data and display it to you in a table. This includes everything with a per-day per-account limit, such as new posts, new blogs, and uploaded media.
+
 ## Mass Deleter
 > Delete drafts or clear your queue
 
