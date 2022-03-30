@@ -22,6 +22,5 @@ Install from the Chrome Web Store via [Install Chrome Extensions](https://addons
 
 ### Android
 
-Currently, the only available method is to use Firefox for Android Nightly; see [this post on blog.mozilla.org](https://blog.mozilla.org/addons/2020/09/29/expanded-extension-support-in-firefox-for-android-nightly/) for instructions on setting up a custom add-on collection.
-
-If you don't want to create your own add-on collection, use the user ID `14681384` and collection name `Tumblr-Enhancements`.
+- Kiwi Browser: install from the Chrome Web Store
+- Firefox for Android Nightly: see [this post on blog.mozilla.org](https://blog.mozilla.org/addons/2020/09/29/expanded-extension-support-in-firefox-for-android-nightly/) for instructions on creating and enabling a custom add-on collection (to skip the creation step, use the user ID `14681384` and collection name `Tumblr-Enhancements`).
