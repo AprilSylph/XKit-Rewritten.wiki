@@ -90,6 +90,9 @@ This script adds a "Mirror this post" button to posts' meatball menus. Clicking 
 
 This script adds an icon in front of the post author's username on posts if the user is both followed by you and follows your primary blog.
 
+Available preferences:
+- Toggle: **Only show posts from mutuals on the dashboard**
+
 ## No Recommended
 > Focus only on what you follow
 
@@ -284,16 +287,19 @@ Only NPF posts can be successfully trimmed, meaning the root post must have been
 This script is a collection of options which subtly change aspects of the Tumblr interface. It does nothing if none of its preferences are enabled.
 
 Available preferences:
-- Toggle: **Attempt to revert the post footer redesign**
-- Toggle: **Hide the note type badges next to the note count**
 - Toggle: **Use a slim layout for filtered posts**
+- Toggle: **Use a slim layout for post footers**
 - Toggle: **Highlight contributed content on reblogs**
+- Toggle: **Show every line of tags by default**
 - Toggle: **Turn "You're caught up" into a separating line**
 - Toggle: **Remove the coloured shadow from focused posts**
 - Toggle: **Remove sticky effect from post avatars**
 - Toggle: **Hide mini-follow buttons on posts**
+- Toggle: **Hide the note type badges in post footers**
+- Toggle: **Hide control button tooltips in the post footer**
 - Toggle: **Hide filtered posts entirely**
 - Toggle: **Hide my own posts on the dashboard**
+- Toggle: **Hide posts that I've liked on the dashboard**
 - Toggle: **Hide my follower count where possible**
 - Toggle: **Hide the "Now, where were we?" button**
 
