@@ -247,6 +247,15 @@ Once confirmed, all public published posts on the selected blog with the given t
 
 This script adds an unread count to tracked tags in the search bar dropdown. On `/tagged/` pages for tags you follow, it will remember the newest post it's seen and use that to determine if posts are unread, so it will be inaccurate if you are not using the "Recent" view.
 
+## Themed Posts
+> Use users' theme colors for posts
+
+This script changes the palette of posts to match the blog's palette.
+
+Available preferences:
+- Toggle: **Enable theming on the blog view**
+- Text field: **Disable theming on these blogs (comma-separated)**
+
 ## TimeFormat
 > Reformat Tumblr's timestamps
 
