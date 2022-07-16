@@ -14,7 +14,7 @@ Available preferences:
 - Toggle: **Make links in posts blue**
 - Toggle: **Remove user-set colours from text in posts**
 - Toggle: **Remove user-set fonts from text in posts**
-- Toggle: **Show alt text as captions below images**
+- Toggle: **Move alt text to captions below images**
 - Selection: **Alt text mode**
   - Option: **Show all alt text** (default)
   - Option: **Only show image descriptions**
@@ -253,6 +253,7 @@ This script adds an unread count to tracked tags in the search bar dropdown. On 
 This script changes the palette of posts to match the blog's palette.
 
 Available preferences:
+- Toggle: **Theme every reblog trail item individually**
 - Toggle: **Enable theming on the blog view**
 - Text field: **Disable theming on these blogs (comma-separated)**
 
