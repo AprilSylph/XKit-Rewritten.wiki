@@ -9,7 +9,7 @@ This script is a collection of accessibility tweaks for the Tumblr dashboard. Wi
 
 Available preferences:
 - Toggle: **Pause GIFs until they are hovered over**
-- Toggle: **De-animate the "You're caught up" carousel**
+- Toggle: **De-animate the Changes/Shop/etc. links carousel**
 - Toggle: **Disable layout element animations**
 - Toggle: **Make links in posts blue**
 - Toggle: **Remove user-set colours from text in posts**
@@ -299,10 +299,12 @@ This script is a collection of options which subtly change aspects of the Tumblr
 Available preferences:
 - Toggle: **Use a slim layout for filtered posts**
 - Toggle: **Highlight contributed content on reblogs**
+- Toggle: **Show the full note count on posts**
 - Toggle: **Show every line of tags by default**
-- Toggle: **Turn "You're caught up" into a separating line**
+- Toggle: **Turn the Changes/Shop/etc. links carousel into a separating line**
 - Toggle: **Remove the coloured shadow from focused posts**
-- Toggle: **Remove sticky effect from post avatars**
+- Toggle: **Remove the sticky effect from the dashboard tab bar**
+- Toggle: **Remove the sticky effect from post avatars**
 - Toggle: **Hide mini-follow buttons on posts**
 - Toggle: **Hide control button tooltips in the post footer**
 - Toggle: **Hide filtered posts entirely**
