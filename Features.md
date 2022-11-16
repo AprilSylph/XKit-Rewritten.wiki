@@ -245,7 +245,13 @@ Once confirmed, all public published posts on the selected blog with the given t
 ## Tag Tracking+
 > Unread counts on followed tags
 
-This script adds an unread count to tracked tags in the search bar dropdown. On `/tagged/` pages for tags you follow, it will remember the newest post it's seen and use that to determine if posts are unread, so it will be inaccurate if you are not using the "Recent" view.
+This script lists your followed tags in the sidebar with unread counts. On `/tagged/` pages for tags you follow, it will remember the newest post it's seen and use that to determine if posts are unread, so it will be inaccurate if you are not using the "Latest" view.
+
+Available preferences:
+- Selection: **Show unread counts**
+  - Option: **Both in search & sidebar** (default)
+  - Option: **Only in the search dropdown**
+  - Option: **Only in the sidebar**
 
 ## Themed Posts
 > Use users' theme colors for posts
