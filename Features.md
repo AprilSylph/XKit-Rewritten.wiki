@@ -289,13 +289,13 @@ Available preferences:
   - Option: **On all reblog items**
 
 ## Trim Reblogs
-> Cut long threads down to size
+> Trim threads after posting or drafting
 
-This script adds a control button to your posts which allows removal of all reblog trail items up to the latest one. This is intended for long threads where only the immediate context for your addition is needed.
+This script adds a control button to your posts which allows removal of individual reblog trail items. (It does **not** appear in the editor.)
 
-If the post has less than two reblog items on it, the button will not appear. This means you can't trim posts if they were reblogged directly from the root post, or from a reblog affected by New XKit's Editable Reblogs.
+When the button is clicked, a modal is opened that lets you pick which reblog trail items to remove. It will not allow trimming if the action would result in an empty post.
 
-Only NPF posts can be successfully trimmed, meaning the root post must have been made with a modern editor. All posts made from the mobile Tumblr apps since ~2018 are NPF, as are all posts made with the [beta post editor on web](https://tumblr.zendesk.com/hc/en-us/articles/360010901913-Using-the-Neue-Post-Format#webnpf).
+Only posts stored in Tumblr's Neue Post Format (NPF) can be reliably trimmed. This means, for the best results, the root post should be NPF. All posts made from the mobile Tumblr apps since ~2018 are NPF, as are all posts made with the [beta post editor on web](https://tumblr.zendesk.com/hc/en-us/articles/360010901913-Using-the-Neue-Post-Format#webnpf).
 
 ## Tweaks
 > Miscellaneous dashboard options
@@ -305,7 +305,6 @@ This script is a collection of options which subtly change aspects of the Tumblr
 Available preferences:
 - Toggle: **Use a slim layout for filtered posts**
 - Toggle: **Highlight contributed content on reblogs**
-- Toggle: **Show the full note count on posts**
 - Toggle: **Show every line of tags by default**
 - Toggle: **Turn the Changes/Shop/etc. links carousel into a separating line**
 - Toggle: **Remove the coloured shadow from focused posts**
