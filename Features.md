@@ -164,8 +164,8 @@ Available preferences:
 - Text field: **Queue tag** - If set, automatically tags all posts queued through Quick Reblog with this tag
 - Toggle: **Remember which posts I've already reblogged** – If enabled, registers root post IDs when reblogging posts, and turns the reblog button green on every instance of those posts
 - Selection: **Remember the last**
-  - Option: **100 posts** (default)
-  - Option: **1000 posts**
+  - Option: **100 posts**
+  - Option: **1,000 posts** (default)
   - Option: **10,000 posts**
 
 ## Quick Tags
@@ -262,6 +262,9 @@ Available preferences:
 - Toggle: **Theme every reblog trail item individually**
 - Toggle: **Enable theming on the blog view**
 - Text field: **Disable theming on these blogs (comma-separated)**
+- Selection: **Disabled/deleted blog theming**
+  - Option: **default/palette color** (default)
+  - Option: **inherit reblogging blog's theme**
 
 ## TimeFormat
 > Reformat Tumblr's timestamps
@@ -316,7 +319,9 @@ Available preferences:
 - Toggle: **Hide my own posts on the dashboard**
 - Toggle: **Hide posts that I've liked on the dashboard**
 - Toggle: **Hide my follower count where possible**
+- Toggle: **Hide the activity notification badge**
 - Toggle: **Hide the "Now, where were we?" button**
+- Toggle: **Hide the Tumblr Live carousel**
 
 ## Vanilla Audio
 > Use the browser's controls for audio posts
