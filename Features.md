@@ -76,7 +76,7 @@ On queue pages, clicking the button will ask to confirm that you want to clear y
 ## Mass Unliker
 > Clear your likes
 
-This script adds a button to the sidebar which, when clicked, prompts you to clear your likes. If confirmed, all your likes will be fetched via the Tumblr API and then unliked one at a time, at a maximum rate of 1 per second.
+This script adds a button to the sidebar on the Likes page which, when clicked, prompts you to clear your likes. If confirmed, all your likes will be fetched via the Tumblr API and then unliked one at a time, at a maximum rate of 1 per second.
 
 Because the fetch process is not perfect, this utility may have to be run multiple times to truly clear an account's likes. Additionally, due to how Tumblr counts likes, you may not end up with a like count of zero, even if your likes page becomes devoid of posts.
 
@@ -298,7 +298,11 @@ This script adds a control button to your posts which allows removal of individu
 
 When the button is clicked, a modal is opened that lets you pick which reblog trail items to remove. It will not allow trimming if the action would result in an empty post.
 
-Only posts stored in Tumblr's Neue Post Format (NPF) can be reliably trimmed. This means, for the best results, the root post should be NPF. All posts made from the mobile Tumblr apps since ~2018 are NPF, as are all posts made with the [beta post editor on web](https://tumblr.zendesk.com/hc/en-us/articles/360010901913-Using-the-Neue-Post-Format#webnpf).
+Only posts stored in Tumblr's Neue Post Format (NPF) can be reliably trimmed. For the best results, the root post should be NPF, and your reblog (nor any of its ancestors in the reblog chain) should at no point have been edited using legacy methods.
+
+All posts made from the mobile Tumblr apps since ~2018 are NPF, as are all posts made with the [new post editor on web](https://tumblr.zendesk.com/hc/en-us/articles/360010901913-Using-the-Neue-Post-Format#webnpf). All reblogs of NPF posts are NPF by default, regardless of the method used. However, _editing_ a reblog of an NPF post using Tumblr's legacy post editor, or a previous version of XKit, will result in the post being stored in the legacy post format instead. Once a reblog is stored in the legacy post format, all downstream reblogs are also legacy.
+
+Asks can be trimmed, but trimmed asks will display incorrectly on blog themes.
 
 ## Tweaks
 > Miscellaneous dashboard options
