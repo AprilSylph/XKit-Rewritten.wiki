@@ -205,6 +205,7 @@ This script remembers posts on the dashboard and adds a semi-transparent effect 
 
 Available preferences:
 - Toggle: **Only dim avatars on seen posts**
+- Toggle: **Hide seen posts from the dashboard**
 
 ## Shorten Posts
 > Limit the length of posts on your dash
