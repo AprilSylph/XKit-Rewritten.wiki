@@ -14,6 +14,7 @@ Available preferences:
 - Toggle: **Make links in posts blue**
 - Toggle: **Remove user-set colours from text in posts**
 - Toggle: **Remove user-set fonts from text in posts**
+- Toggle: **Use regular-width scrollbars in Firefox**
 - Toggle: **Move alt text to captions below images**
 - Selection: **Alt text mode**
   - Option: **Show all alt text** (default)
@@ -186,7 +187,7 @@ Available preferences:
 ## Quote Replies
 > Reply to replies from the Activity page
 
-This script adds a button to each reply notification on your activity pages. When clicked, it will draft a new post quoting that reply.
+This script adds a button to each reply notification. When clicked, it will draft a new post quoting that reply.
 
 If you allow pop-ups from Tumblr, this will automatically open a new tab to your drafts page, then open the post editor for the new draft. Otherwise, there will simply be a notification stating that the draft was created.
 
