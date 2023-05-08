@@ -185,14 +185,15 @@ Available preferences:
 - Embedded page: **Manage tag bundles** – Allows you to define, edit, and delete bundles of tags
 
 ## Quote Replies
-> Reply to replies from the Activity page
+> Reply to reply notifications
 
-This script adds a button to each reply notification. When clicked, it will draft a new post quoting that reply.
+This script adds a button to each reply notification. When clicked, it will draft a new post quoting that reply, and then open the edit form for that draft.
 
-If you allow pop-ups from Tumblr, this will automatically open a new tab to your drafts page, then open the post editor for the new draft. Otherwise, there will simply be a notification stating that the draft was created.
+Optionally, you can set the script to instead open the draft in a new tab. This requires pop-ups from Tumblr to be allowed; if a new tab cannot be opened, the script will simply give you a notification that the draft was created.
 
 Available preferences:
 - Toggle: **Automatically tag the quoted user**
+- Toggle: **Open created posts in new tabs**
 
 ## Scroll to Bottom
 > Load ALL the posts!
@@ -321,6 +322,7 @@ Available preferences:
 - Toggle: **Remove the sticky effect from post avatars**
 - Toggle: **Hide mini-follow buttons on posts**
 - Toggle: **Hide control button tooltips in the post footer**
+- Toggle: **Hide the "blaze" and "tip" button labels**
 - Toggle: **Hide filtered posts entirely**
 - Toggle: **Hide my own posts on the dashboard**
 - Toggle: **Hide posts that I've liked on the dashboard**
