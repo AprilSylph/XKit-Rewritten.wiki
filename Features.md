@@ -39,10 +39,10 @@ Available preferences:
 This script hides visual media (images and video) on posts until the media is hovered over.
 
 Available preferences:
-- Selection: **Hide media from**
-  - Option: **flagged blogs only** (default)
-  - Option: **all blogs**
-- Text field: **Treat these blogs as flagged (comma-separated)**
+- Selection: **Hide media from:**
+  - Option: **mature posts & blogs** (default)
+  - Option: **all posts**
+- Text field: **Treat these blogs as mature (comma-separated)**
 
 ## Collapsed Queue
 > Shorten posts in your queue
