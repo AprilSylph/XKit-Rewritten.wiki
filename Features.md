@@ -255,6 +255,7 @@ Available preferences:
   - Option: **Both in search & sidebar** (default)
   - Option: **Only in the search dropdown**
   - Option: **Only in the sidebar**
+- Toggle: **Only show tags with new posts in the sidebar**
 
 ## Themed Posts
 > Use users' theme colors for posts
