@@ -43,6 +43,7 @@ Available preferences:
   - Option: **mature posts & blogs** (default)
   - Option: **all posts**
 - Text field: **Treat these blogs as mature (comma-separated)**
+- Text field: **Treat these tags as mature (comma-separated)**
 
 ## Collapsed Queue
 > Shorten posts in your queue
@@ -102,7 +103,7 @@ This script is a collection of options for removing recommended content. With al
 To hide posts from your followed tags, disable "Include followed tag posts" in your [dashboard settings](https://www.tumblr.com/settings/dashboard).
 
 Available preferences:
-- Toggle: **Hide recommended posts on the dashboard**
+- Toggle: **Hide experimental types of recommended posts**
 - Toggle: **Hide the answertime banner**
 - Toggle: **Hide recommended blogs between posts**
 - Toggle: **Hide recommended tags between posts**
@@ -279,22 +280,6 @@ Available preferences:
 - Text field: **Format** - Moment.js formatting syntax. Uses ISO 8601 format if set to nothing.
 - Toggle: **Append relative time**
 
-## Timestamps
-> See when a post was made
-
-**NOTE**: This feature is superceded by Tumblr's own "show timestamps on posts, reblogs, and notes" option, available in your [Dashboard Settings](https://www.tumblr.com/settings/dashboard). It may be removed in the future.
-
-This script adds short timestamps to post footers next to the post's note count, reminiscient of the [*Tumblr Official* theme](https://www.tumblr.com/theme/37310).
-
-Available preferences:
-- Toggle: **Show the year on current-year datestamps**
-- Toggle: **Show extra verbose timestamps in post headers**
-- Toggle: **Use ISO 8601 format for verbose timestamps**
-- Selection: **Reblog Timestamps**
-  - Option: **None**
-  - Option: **Only on original post** (default)
-  - Option: **On all reblog items**
-
 ## Trim Reblogs
 > Trim threads after posting or drafting
 
@@ -323,15 +308,18 @@ Available preferences:
 - Toggle: **Remove the sticky effect from the dashboard tab bar**
 - Toggle: **Remove the sticky effect from post avatars**
 - Toggle: **Hide mini-follow buttons on posts**
+- Toggle: **Hide following/mutuals indicators on notifications**
 - Toggle: **Hide control button tooltips in the post footer**
 - Toggle: **Hide the "blaze" and "tip" button labels**
 - Toggle: **Hide filtered posts entirely**
 - Toggle: **Hide my own posts on the dashboard**
 - Toggle: **Hide posts that I've liked on the dashboard**
 - Toggle: **Hide my follower count where possible**
-- Toggle: **Hide the activity notification badge**
+- Toggle: **Hide the Home/Following unread badge**
+- Toggle: **Hide the Activity notification badge**
 - Toggle: **Hide the "Now, where were we?" button**
 - Toggle: **Hide the Tumblr Live carousel**
+- Toggle: **Force the default dashboard tab to "Following"**
 
 ## Vanilla Audio
 > Use the browser's controls for audio posts
