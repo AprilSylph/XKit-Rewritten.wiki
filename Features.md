@@ -75,6 +75,15 @@ On drafts pages, clicking the button will prompt you to enter a date to delete d
 
 On queue pages, clicking the button will ask to confirm that you want to clear your queue. If confirmed, all queued posts on that blog will be gathered, and then deleted in batches of 100. While scheduled posts do appear on the queue page, they are ignored.
 
+## Mass Privater
+> Unpublish posts by time range or tag
+
+This script adds a button to the sidebar on your blogs' admin views which, when clicked, will prompt you to enter criteria for which posts you would like to make private. You can choose which blog to affect, a "before" date/time, and optionally enter tags to query by.
+
+There is a confirmation prompt after you submit your criteria, allowing you to double-check your choices.
+
+If confirmed, all published posts matching your criteria will be fetched via the Tumblr API, and then made private in batches of 100.
+
 ## Mass Unliker
 > Clear your likes
 
