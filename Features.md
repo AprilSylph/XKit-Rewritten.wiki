@@ -103,6 +103,7 @@ This script adds an icon in front of the post author's username on posts if the 
 
 Available preferences:
 - Toggle: **Only show posts from mutuals on the dashboard**
+- Toggle: **Only show notifications from mutuals in the activity feed**
 
 ## No Recommended
 > Focus only on what you follow
@@ -315,7 +316,6 @@ Available preferences:
 - Toggle: **Turn the Changes/Shop/etc. links carousel into a separating line**
 - Toggle: **Remove the coloured shadow from focused posts**
 - Toggle: **Remove the sticky effect from the dashboard tab bar**
-- Toggle: **Remove the sticky effect from post avatars**
 - Toggle: **Hide mini-follow buttons on posts**
 - Toggle: **Hide following/mutuals indicators on notifications**
 - Toggle: **Hide control button tooltips in the post footer**
@@ -328,7 +328,6 @@ Available preferences:
 - Toggle: **Hide the Activity notification badge**
 - Toggle: **Hide the "Now, where were we?" button**
 - Toggle: **Hide the Tumblr Live carousel**
-- Toggle: **Force the default dashboard tab to "Following"**
 
 ## Vanilla Audio
 > Use the browser's controls for audio posts
