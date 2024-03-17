@@ -14,7 +14,7 @@ Available preferences:
 - Toggle: **Make links in posts blue**
 - Toggle: **Remove user-set colours from text in posts**
 - Toggle: **Remove user-set fonts from text in posts**
-- Toggle: **Use regular-width scrollbars in Firefox**
+- Toggle: **Use regular-width scrollbars**
 - Toggle: **Move alt text to captions below images**
 - Selection: **Alt text mode**
   - Option: **Show all alt text** (default)
@@ -119,6 +119,7 @@ Available preferences:
 - Toggle: **Hide recommended tags between posts**
 - Toggle: **Hide related posts in the photo lightbox**
 - Toggle: **Hide recommended blogs in the sidebar**
+- Toggle: **Hide recommended blogs in the blog view sidebar**
 - Toggle: **Hide the Tumblr Radar**
 
 ## NotificationBlock
@@ -324,10 +325,9 @@ Available preferences:
 - Toggle: **Hide my own posts on the dashboard**
 - Toggle: **Hide posts that I've liked on the dashboard**
 - Toggle: **Hide my follower count where possible**
-- Toggle: **Hide the Home/Following unread badge**
+- Toggle: **Hide the Home/Following unread count**
 - Toggle: **Hide the Activity notification badge**
 - Toggle: **Hide the "Now, where were we?" button**
-- Toggle: **Hide the Tumblr Live carousel**
 
 ## Vanilla Audio
 > Use the browser's controls for audio posts
