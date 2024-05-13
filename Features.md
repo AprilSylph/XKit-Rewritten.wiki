@@ -149,6 +149,9 @@ Available preferences:
 ## Panorama
 > Widescreen dashboard
 
+> [!NOTE]
+> This feature is not currently functional.
+
 This script changes the layout of the Tumblr web interface to fill all available horizontal space. It only takes effect on the site's desktop layout.
 
 ## PostBlock
@@ -244,6 +247,7 @@ This script adds controls to the top of the dashboard, the blog subscriptions ti
 Available preferences:
 - Toggle: **Always show my own reblogs**
 - Toggle: **Always show reblogs with contributed content**
+- Toggle: **Always show reblogs of blogs I don't follow**
 - Text field: **Always show reblogs from these blogs (comma-separated)**
 
 ## Tag Replacer
@@ -318,6 +322,7 @@ Available preferences:
 - Toggle: **Remove the coloured shadow from focused posts**
 - Toggle: **Remove the sticky effect from the dashboard tab bar**
 - Toggle: **Hide mini-follow buttons on posts**
+- Toggle: **Make following/mutuals indicators on notifications more subtle**
 - Toggle: **Hide following/mutuals indicators on notifications**
 - Toggle: **Hide control button tooltips in the post footer**
 - Toggle: **Hide the "blaze" and "tip" button labels**
