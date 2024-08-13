@@ -22,5 +22,6 @@ Install from the Chrome Web Store via [Install Chrome Extensions](https://addons
 
 ### Android
 
-- Kiwi Browser: install from the [Chrome Web Store](https://chrome.google.com/webstore/detail/xkit-rewritten/ehgbadgnkmeeldglkmnplolneidgpbcm)
 - Firefox: install from [addons.mozilla.org](https://addons.mozilla.org/addon/xkit-rewritten/)
+- Kiwi Browser: install from the [Chrome Web Store](https://chrome.google.com/webstore/detail/xkit-rewritten/ehgbadgnkmeeldglkmnplolneidgpbcm)
+
