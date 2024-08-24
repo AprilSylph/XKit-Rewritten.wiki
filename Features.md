@@ -189,8 +189,6 @@ Available preferences:
 
 This script adds a button to your posts and the post editor which allows you to add bundles of tags in a single click.
 
-This script requires the beta post editor to be enabled for all its features to function.
-
 This script does not need to be enabled for *Quick Reblog* to use its data.
 
 Available preferences:
