@@ -117,6 +117,7 @@ Available preferences:
 - Toggle: **Hide the answertime banner**
 - Toggle: **Hide recommended blogs between posts**
 - Toggle: **Hide recommended tags between posts**
+- Toggle: **Hide recommended communities between posts**
 - Toggle: **Hide related posts in the photo lightbox**
 - Toggle: **Hide recommended blogs in the sidebar**
 - Toggle: **Hide recommended blogs in the blog view sidebar**
@@ -265,10 +266,6 @@ Once confirmed, all public published posts on the selected blog with the given t
 This script lists your followed tags in the sidebar with unread counts. On `/tagged/` pages for tags you follow, it will remember the newest post it's seen and use that to determine if posts are unread, so it will be inaccurate if you are not using the "Latest" view.
 
 Available preferences:
-- Selection: **Show unread counts**
-  - Option: **Both in search & sidebar** (default)
-  - Option: **Only in the search dropdown**
-  - Option: **Only in the sidebar**
 - Toggle: **Only show tags with new posts in the sidebar**
 
 ## Themed Posts
@@ -329,6 +326,7 @@ Available preferences:
 - Toggle: **Hide posts that I've liked on the dashboard**
 - Toggle: **Hide my follower count where possible**
 - Toggle: **Hide the Home/Following unread count**
+- Toggle: **Hide the Communities notification badge**
 - Toggle: **Hide the Activity notification badge**
 - Toggle: **Hide the "Now, where were we?" button**
 
