@@ -110,7 +110,7 @@ Available preferences:
 
 This script is a collection of options for removing recommended content. With all options disabled, it does nothing.
 
-To hide posts from your followed tags, disable "Include followed tag posts" in your [dashboard settings](https://www.tumblr.com/settings/dashboard).
+Most recommended posts that are injected into the Following feed can be disabled in your [dashboard settings](https://www.tumblr.com/settings/dashboard#in-your-orbit-toggle).
 
 Available preferences:
 - Toggle: **Hide experimental types of recommended posts**
