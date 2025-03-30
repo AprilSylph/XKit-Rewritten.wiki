@@ -9,7 +9,7 @@ This script is a collection of accessibility tweaks for the Tumblr dashboard. Wi
 
 Available preferences:
 - Toggle: **Pause GIFs until they are hovered over**
-- Toggle: **De-animate the Changes/Shop/etc. links carousel**
+- Toggle: **De-animate the Changes/Staff Picks/etc. links carousel**
 - Toggle: **Disable layout element animations**
 - Toggle: **Make links in posts blue**
 - Toggle: **Remove user-set colours from text in posts**
@@ -114,10 +114,12 @@ Most recommended posts that are injected into the Following feed can be disabled
 
 Available preferences:
 - Toggle: **Hide experimental types of recommended posts**
+- Toggle: **Hide posts from non-joined communities in For You**
 - Toggle: **Hide the answertime banner**
 - Toggle: **Hide recommended blogs between posts**
 - Toggle: **Hide recommended tags between posts**
 - Toggle: **Hide recommended communities between posts**
+- Toggle: **Hide suggested communities in the search dropdown**
 - Toggle: **Hide related posts in the photo lightbox**
 - Toggle: **Hide recommended blogs in the sidebar**
 - Toggle: **Hide recommended blogs in the blog view sidebar**
@@ -313,7 +315,7 @@ Available preferences:
 - Toggle: **Use a slim layout for filtered posts**
 - Toggle: **Highlight contributed content on reblogs**
 - Toggle: **Show every line of tags by default**
-- Toggle: **Turn the Changes/Shop/etc. links carousel into a separating line**
+- Toggle: **Turn the Changes/Staff Picks/etc. links carousel into a separating line**
 - Toggle: **Remove the coloured shadow from focused posts**
 - Toggle: **Remove the sticky effect from the dashboard tab bar**
 - Toggle: **Hide mini-follow buttons on posts**
