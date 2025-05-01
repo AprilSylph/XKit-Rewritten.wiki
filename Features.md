@@ -20,10 +20,14 @@ Available preferences:
   - Option: **Show all alt text** (default)
   - Option: **Only show image descriptions**
 
+<br/>
+
 ## Anti-Capitalism
 > Hide advertisement containers
 
-This script hides ad containers and the "Sponsored" section in the sidebar. While it *hides* ads, it does not *block* anything; it is intended to be complimentary to [Tumblr Ad-Free Browsing](https://www.tumblr.com/settings/ad-free-browsing) or a wide-spectrum blocker such as [uBlock Origin](https://github.com/gorhill/ublock#readme).
+This script hides ad containers and the "Sponsored" section in the sidebar. While it *hides* ads, it does not *block* anything; it is intended to be complimentary to [Tumblr Premium](https://www.tumblr.com/premium) or a wide-spectrum blocker such as [uBlock Origin](https://github.com/gorhill/ublock#readme).
+
+<br/>
 
 ## Classic Search
 > Go to tagged pages easily
@@ -32,6 +36,8 @@ This script changes the behaviour of Tumblr's search bar to go to `/tagged/` pag
 
 Available preferences:
 - Toggle: **Open tagged pages in a new tab**
+
+<br/>
 
 ## CleanFeed
 > Browse safely in public
@@ -45,6 +51,8 @@ Available preferences:
 - Text field: **Treat these blogs as mature (comma-separated)**
 - Text field: **Treat these tags as mature (comma-separated)**
 
+<br/>
+
 ## Collapsed Queue
 > Shorten posts in your queue
 
@@ -54,6 +62,8 @@ Available preferences:
 - Toggle: **Run on the queue page**
 - Toggle: **Run on the drafts page**
 
+<br/>
+
 ## Hide Avatars
 
 This script makes user avatars invisible on a username basis.
@@ -61,10 +71,14 @@ This script makes user avatars invisible on a username basis.
 Available preferences:
 - Text field: **Usernames (comma-separated)**
 
+<br/>
+
 ## Limit Checker
 > Check post limit and more
 
 This script adds a button to the sidebar which, when clicked, will fetch your account's action limit data and display it to you in a table. This includes everything with a per-day per-account limit, such as new posts, new blogs, and uploaded media.
+
+<br/>
 
 ## Mass Deleter
 > Delete drafts or clear your queue
@@ -75,6 +89,8 @@ On drafts pages, clicking the button will prompt you to enter a date to delete d
 
 On queue pages, clicking the button will ask to confirm that you want to clear your queue. If confirmed, all queued posts on that blog will be gathered, and then deleted in batches of 100. While scheduled posts do appear on the queue page, they are ignored.
 
+<br/>
+
 ## Mass Privater
 > Unpublish posts by time range or tag
 
@@ -84,6 +100,8 @@ There is a confirmation prompt after you submit your criteria, allowing you to d
 
 If confirmed, all published posts matching your criteria will be fetched via the Tumblr API, and then made private in batches of 100.
 
+<br/>
+
 ## Mass Unliker
 > Clear your likes
 
@@ -91,10 +109,14 @@ This script adds a button to the sidebar on the Likes page which, when clicked, 
 
 Because the fetch process is not perfect, this utility may have to be run multiple times to truly clear an account's likes. Additionally, due to how Tumblr counts likes, you may not end up with a like count of zero, even if your likes page becomes devoid of posts.
 
+<br/>
+
 ## Mirror Posts
 > Back up posts to public archives
 
 This script adds a "Mirror this post" button to posts' meatball menus. Clicking it will open a modal which allows you to choose between backing the post up via archive.today or the WayBack Machine.
+
+<br/>
 
 ## Mutual Checker
 > See who follows you back
@@ -104,6 +126,8 @@ This script adds an icon in front of the post author's username on posts if the 
 Available preferences:
 - Toggle: **Only show posts from mutuals on the dashboard**
 - Toggle: **Only show notifications from mutuals in the activity feed**
+
+<br/>
 
 ## No Recommended
 > Focus only on what you follow
@@ -125,15 +149,21 @@ Available preferences:
 - Toggle: **Hide recommended blogs in the blog view sidebar**
 - Toggle: **Hide the Tumblr Radar**
 
+<br/>
+
 ## NotificationBlock
 > Block a post's notifications
 
 This script adds a "Block notifications" button to your posts' meatball menus. Blocking a post's notifications will hide all notifications for all instances of that post on your activity page, with no indication they were hidden. To unblock a post's notifications, find the post again and use the "Unblock notifications" meatball menu button.
 
+<br/>
+
 ## Open In Tabs
 > Open links and blogs in new tabs
 
 This script disables the on-dashboard blog view and instead opens all links that could even roughly be considered "external" in a new tab.
+
+<br/>
 
 ## Painter
 > Add colour to your dashboard posts
@@ -149,13 +179,28 @@ Available preferences:
 - Text field: **Tags to highlight (comma separated)**
 - Toggle: **Also highlight for tags on source posts**
 
+<br/>
+
 ## Panorama
 > Widescreen dashboard
 
-> [!NOTE]
-> This feature is not currently functional.
-
 This script changes the layout of the Tumblr web interface to fill all available horizontal space. It only takes effect on the site's desktop layout.
+
+Available preferences:
+- Toggle: **Widen the main post column**
+- Toggle: **Widen Tumblr Community columns**
+- Toggle: **Widen Tumblr Patio columns**
+- Selection: **Maximum post width**
+  - Option: **640px**
+  - Option: **800px**
+  - Option: **1024px**
+  - Option: **1280px** (default)
+  - Option: **1536px**
+  - Option: **1792px**
+  - Option: **2048px**
+  - Option: **Unlimited**
+
+<br/>
 
 ## PostBlock
 > Disappear all instances of a post
@@ -164,6 +209,8 @@ This script adds a "Block this post" button to posts' meatball menus. Blocking a
 
 Available preferences:
 - Embedded page: **Manage blocked posts** – Displays your blocked post IDs (listed oldest-first) with per-ID unblock buttons.
+
+<br/>
 
 ## Quick Reblog
 
@@ -187,6 +234,8 @@ Available preferences:
   - Option: **1,000 posts** (default)
   - Option: **10,000 posts**
 
+<br/>
+
 ## Quick Tags
 > Add tags to posts easily
 
@@ -200,6 +249,8 @@ Available preferences:
 - Toggle: **Automatically tag asker when answering**
 - Embedded page: **Manage tag bundles** – Allows you to define, edit, and delete bundles of tags
 
+<br/>
+
 ## Quote Replies
 > Reply to reply notifications
 
@@ -211,10 +262,14 @@ Available preferences:
 - Toggle: **Automatically tag the quoted user**
 - Toggle: **Open created posts in new tabs**
 
+<br/>
+
 ## Scroll to Bottom
 > Load ALL the posts!
 
 This script adds a reverse version of Tumblr's scroll to top button. Clicking it will scroll the page down until there are no more posts to load, making it easy to load all posts on queue and drafts pages, provided endless scrolling is enabled.
+
+<br/>
 
 ## Seen Posts
 > Dim the posts you've seen already
@@ -224,6 +279,8 @@ This script remembers posts on the dashboard and adds a semi-transparent effect 
 Available preferences:
 - Toggle: **Only dim avatars on seen posts**
 - Toggle: **Hide seen posts from the dashboard**
+
+<br/>
 
 ## Shorten Posts
 > Limit the length of posts on your dash
@@ -240,6 +297,8 @@ Available preferences:
   - Option: **2x viewport height**
   - Option: **4x viewport height**
 
+<br/>
+
 ## Show Originals
 > Hide reblogged posts by default
 
@@ -250,6 +309,8 @@ Available preferences:
 - Toggle: **Always show reblogs with contributed content**
 - Toggle: **Always show reblogs of blogs I don't follow**
 - Text field: **Always show reblogs from these blogs (comma-separated)**
+
+<br/>
 
 ## Tag Replacer
 > Replace old tags in bulk
@@ -262,6 +323,8 @@ You can specify zero, one, or more tags to replace the tag with. It is possible 
 
 Once confirmed, all public published posts on the selected blog with the given tag will be fetched. Then, they will be processed in batches of 100 via the Mass Post Editor API. Since adding tags and deleting tags cannot be done simultaneously this way, replacing a tag will process the batch twice: first to add new tags, then to delete old tags.
 
+<br/>
+
 ## Tag Tracking+
 > Unread counts on followed tags
 
@@ -269,6 +332,8 @@ This script lists your followed tags in the sidebar with unread counts. On `/tag
 
 Available preferences:
 - Toggle: **Only show tags with new posts in the sidebar**
+
+<br/>
 
 ## Themed Posts
 > Use users' theme colors for posts
@@ -283,6 +348,8 @@ Available preferences:
   - Option: **default/palette color** (default)
   - Option: **inherit reblogging blog's theme**
 
+<br/>
+
 ## TimeFormat
 > Reformat Tumblr's timestamps
 
@@ -291,6 +358,8 @@ This script allows you to apply [Moment.js formatting](https://momentjs.com/docs
 Available preferences:
 - Text field: **Format** - Moment.js formatting syntax. Uses ISO 8601 format if set to nothing.
 - Toggle: **Append relative time**
+
+<br/>
 
 ## Trim Reblogs
 > Trim threads after posting or drafting
@@ -304,6 +373,8 @@ Only posts stored in Tumblr's Neue Post Format (NPF) can be reliably trimmed. Fo
 All posts made from the mobile Tumblr apps since ~2018 are NPF, as are all posts made with the [new post editor on web](https://tumblr.zendesk.com/hc/en-us/articles/360010901913-Using-the-Neue-Post-Format#webnpf). All reblogs of NPF posts are NPF by default, regardless of the method used. However, _editing_ a reblog of an NPF post using Tumblr's legacy post editor, or a previous version of XKit, will result in the post being stored in the legacy post format instead. Once a reblog is stored in the legacy post format, all downstream reblogs are also legacy.
 
 Asks can be trimmed, but trimmed asks will display incorrectly on blog themes.
+
+<br/>
 
 ## Tweaks
 > Miscellaneous dashboard options
@@ -332,6 +403,8 @@ Available preferences:
 - Toggle: **Hide the Activity notification badge**
 - Toggle: **Hide the "Now, where were we?" button**
 
+<br/>
+
 ## Vanilla Audio
 > Use the browser's controls for audio posts
 
@@ -344,6 +417,8 @@ Available preferences:
   - Option: **50%**
   - Option: **75%**
   - Option: **100%** (default)
+
+<br/>
 
 ## Vanilla Video
 > Use the browser's controls for video posts
