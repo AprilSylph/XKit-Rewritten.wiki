@@ -1,4 +1,4 @@
-XKit Rewritten is a bundled collection of scripts, none of which are enabled by default. This page details the behaviour of each one.
+XKit Rewritten is a bundled collection of features, none of which are enabled by default. This page details the behaviour of each one.
 
 ---
 
@@ -27,12 +27,16 @@ Available preferences:
 
 This script hides ad containers and the "Sponsored" section in the sidebar. While it *hides* ads, it does not *block* anything; it is intended to be complimentary to [Tumblr Premium](https://www.tumblr.com/premium) or a wide-spectrum blocker such as [uBlock Origin](https://github.com/gorhill/ublock#readme).
 
+Available preferences:
+- Toggle: **Hide Blazed posts**
+
 <br/>
 
 ## Classic Search
 > Go to tagged pages easily
 
-This script changes the behaviour of Tumblr's search bar to go to `/tagged/` pages by default, rather than `/search/`. It does not change the behaviour of the dropdown that appears when typing, or any of its items.
+This script changes the behaviour of Tumblr's search bar to go to `/tagged/` pages by default, rather than `/search/`.  
+It does not change the behaviour of the dropdown that appears when typing, or any of its items.
 
 Available preferences:
 - Toggle: **Open tagged pages in a new tab**
@@ -279,23 +283,6 @@ This script remembers posts on the dashboard and adds a semi-transparent effect 
 Available preferences:
 - Toggle: **Only dim avatars on seen posts**
 - Toggle: **Hide seen posts from the dashboard**
-
-<br/>
-
-## Shorten Posts
-> Limit the length of posts on your dash
-
-This script limits the amount of vertical space that posts can each take up, and adds an "Expand" button to the bottom of shortened posts.
-
-Available preferences:
-- Toggle: **Show tags on shortened posts**
-- Selection: **Maximum post height**
-  - Option: **0.25x viewport height**
-  - Option: **0.5x viewport height**
-  - Option: **1x viewport height** (default)
-  - Option: **1.5x viewport height**
-  - Option: **2x viewport height**
-  - Option: **4x viewport height**
 
 <br/>
 
