@@ -9,6 +9,9 @@ This script is a collection of accessibility tweaks for the Tumblr dashboard. Wi
 
 Available preferences:
 - Toggle: **Pause GIFs until they are hovered over**
+- Selection: **Download paused GIFs:**
+  - Option: **immediately** (default)
+  - Option: **when hovered**
 - Toggle: **De-animate the Changes/Staff Picks/etc. links carousel**
 - Toggle: **Disable layout element animations**
 - Toggle: **Make links in posts blue**
@@ -70,10 +73,10 @@ Available preferences:
 
 ## Hide Avatars
 
-This script makes user avatars invisible on a username basis.
+This script makes user avatars invisible on a blogname basis.
 
 Available preferences:
-- Text field: **Usernames (comma-separated)**
+- Text field: **Blognames (comma-separated)**
 
 <br/>
 
