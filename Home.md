@@ -6,7 +6,7 @@ This project started in July 2020 and has been available for download since Marc
 
 <br>
 
-### Frequently asked questions
+## Frequently asked questions
 
 > **Do I need to remove New XKit to install XKit Rewritten?**
 
@@ -22,6 +22,6 @@ Outbox has been rebuilt as the separate extension [Outbox for Tumblr](https://gi
 
 <br>
 
-### Continue reading
+## Continue reading
 
 * [Features &rarr;](https://github.com/AprilSylph/XKit-Rewritten/wiki/Features)
