@@ -35,6 +35,16 @@ Available preferences:
 
 <br/>
 
+## Classic Footer
+> See the total note count on posts
+
+This script rearranges the post footer to be more reminiscient of its pre-2025 layout, with a single combined note count in the left corner and all the engagement buttons (Share, Reply, Reblog, Like) in a group on the right.
+
+Available preferences:
+- Toggle: **Turn reblog buttons back into links**
+
+<br/>
+
 ## Classic Search
 > Go to tagged pages easily
 
@@ -383,7 +393,6 @@ Available preferences:
 - Toggle: **Make following/mutuals indicators on notifications more subtle**
 - Toggle: **Hide following/mutuals indicators on notifications**
 - Toggle: **Hide control button tooltips in the post footer**
-- Toggle: **Hide the "blaze" and "tip" button labels**
 - Toggle: **Hide filtered posts entirely**
 - Toggle: **Hide my own posts on the dashboard**
 - Toggle: **Hide posts that I've liked on the dashboard**
@@ -391,7 +400,6 @@ Available preferences:
 - Toggle: **Hide the Home/Following unread count**
 - Toggle: **Hide the Communities notification badge**
 - Toggle: **Hide the Activity notification badge**
-- Toggle: **Hide the "Now, where were we?" button**
 
 <br/>
 
