@@ -20,8 +20,7 @@ Install from the Chrome Web Store via [Install Chrome Extensions](https://addons
 
 ## On mobile devices
 
-### Android
+### Firefox for Android
 
-- Firefox: install from [addons.mozilla.org](https://addons.mozilla.org/addon/xkit-rewritten/)
-- Kiwi Browser: install from the [Chrome Web Store](https://chrome.google.com/webstore/detail/xkit-rewritten/ehgbadgnkmeeldglkmnplolneidgpbcm)
+Install from AMO: [XKit Rewritten | addons.mozilla.org](https://addons.mozilla.org/addon/xkit-rewritten/)
 
