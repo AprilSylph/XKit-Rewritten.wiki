@@ -2,11 +2,11 @@
 
 ### Firefox
 
-Install from AMO: [XKit Rewritten | addons.mozilla.org](https://addons.mozilla.org/addon/xkit-rewritten/)
+[**XKit Rewritten – Get this Extension for 🦊 Firefox**](https://addons.mozilla.org/addon/xkit-rewritten/)
 
 ### Chrome
 
-Install from the Chrome Web Store: [XKit Rewritten - Chrome Web Store](https://chrome.google.com/webstore/detail/xkit-rewritten/ehgbadgnkmeeldglkmnplolneidgpbcm)
+[**XKit Rewritten - Chrome Web Store**](https://chrome.google.com/webstore/detail/xkit-rewritten/ehgbadgnkmeeldglkmnplolneidgpbcm)
 
 ### Edge
 
@@ -14,13 +14,13 @@ Install from the Chrome Web Store. For more information, see https://support.mic
 
 ### Opera
 
-Install from the Chrome Web Store via [Install Chrome Extensions](https://addons.opera.com/en/extensions/details/install-chrome-extensions/).
+Install from the Chrome Web Store. For more information, see https://help.opera.com/en/latest/customization/#extensions.
 
----
+<br>
 
 ## On mobile devices
 
 ### Firefox for Android
 
-Install from AMO: [XKit Rewritten | addons.mozilla.org](https://addons.mozilla.org/addon/xkit-rewritten/)
+[**XKit Rewritten – Get this Extension for 🦊 Firefox**](https://addons.mozilla.org/addon/xkit-rewritten/)
 
