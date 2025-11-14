@@ -46,7 +46,7 @@ Available preferences:
 <br/>
 
 ## Classic Search
-> Go to tagged pages easily
+> Go to tagged pages more easily
 
 This script changes the behaviour of Tumblr's search bar to go to `/tagged/` pages by default, rather than `/search/`.  
 It does not change the behaviour of the dropdown that appears when typing, or any of its items.
@@ -71,7 +71,7 @@ Available preferences:
 <br/>
 
 ## Collapsed Queue
-> Shorten posts in your queue
+> Shorten posts in your queue or drafts
 
 This script limits the height of posts on queue pages - making the post content scrollable - to make it easier to rearrange the queue post order.
 
@@ -82,6 +82,7 @@ Available preferences:
 <br/>
 
 ## Hide Avatars
+> Disappear avatars of specified blogs
 
 This script makes user avatars invisible on a blogname basis.
 
@@ -169,7 +170,7 @@ Available preferences:
 <br/>
 
 ## NotificationBlock
-> Block a post's notifications
+> Hide activity about a post
 
 This script adds a "Block notifications" button to your posts' meatball menus. Blocking a post's notifications will hide all notifications for all instances of that post on your activity page, with no indication they were hidden. To unblock a post's notifications, find the post again and use the "Unblock notifications" meatball menu button.
 
@@ -230,6 +231,7 @@ Available preferences:
 <br/>
 
 ## Quick Reblog
+> Reblog posts with a single click
 
 This script adds a small post form next to reblog buttons on posts, when the reblog button is hovered over.
 
@@ -254,7 +256,7 @@ Available preferences:
 <br/>
 
 ## Quick Tags
-> Add tags to posts easily
+> Add tags to posts more easily
 
 This script adds a button to your posts and the post editor which allows you to add bundles of tags in a single click.
 
@@ -300,7 +302,7 @@ Available preferences:
 <br/>
 
 ## Show Originals
-> Hide reblogged posts by default
+> Add an “Original Posts” tab to your timelines
 
 This script adds controls to the top of the dashboard, the blog subscriptions timeline, and blog views which allow you to switch between viewing all posts or only original posts.
 
@@ -400,11 +402,12 @@ Available preferences:
 - Toggle: **Hide the Home/Following unread count**
 - Toggle: **Hide the Communities notification badge**
 - Toggle: **Hide the Activity notification badge**
+- Toggle: **Hide the floating “New posts” indicator button on the dashboard**
 
 <br/>
 
 ## Vanilla Audio
-> Use the browser's controls for audio posts
+> Use the browser's controls for audio
 
 This script hides the play button on audio blocks in posts, and inserts a browser-native audio player underneath. The appearance of this player varies between browsers.
 
@@ -419,7 +422,7 @@ Available preferences:
 <br/>
 
 ## Vanilla Video
-> Use the browser's controls for video posts
+> Use the browser's controls for video
 
 This script hides Tumblr's video player and inserts a browser-native video player in its place, with controls shown and autoplay disabled. The appearance of this player varies between browsers.
 
