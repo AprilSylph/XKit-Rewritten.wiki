@@ -42,6 +42,8 @@ This script rearranges the post footer to be more reminiscient of its pre-2025 l
 
 Available preferences:
 - Toggle: **Turn reblog buttons back into links**
+- Toggle: **Use a modern look for the note count**
+- Toggle: **Hide the note count on posts with no notes**
 
 <br/>
 
@@ -385,6 +387,7 @@ This script is a collection of options which subtly change aspects of the Tumblr
 
 Available preferences:
 - Toggle: **Restore links to individual posts in the post header**
+- Toggle: **Make the “Create” button start a new text post**
 - Toggle: **Use a slim layout for filtered posts**
 - Toggle: **Highlight contributed content on reblogs**
 - Toggle: **Show every line of tags by default**
@@ -398,6 +401,7 @@ Available preferences:
 - Toggle: **Hide filtered posts entirely**
 - Toggle: **Hide my own posts on the dashboard**
 - Toggle: **Hide posts that I've liked on the dashboard**
+- Toggle: **Hide all posts from blogs I've blocked**
 - Toggle: **Hide my follower count where possible**
 - Toggle: **Hide the Home/Following unread count**
 - Toggle: **Hide the Communities notification badge**
