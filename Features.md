@@ -1,4 +1,6 @@
-XKit Rewritten is a bundled collection of features, none of which are enabled by default. This page details the behaviour of each one.
+XKit Rewritten is a bundled collection of features, none of which are enabled by default.
+
+This page details the behaviour of each one.
 
 ---
 
@@ -245,8 +247,8 @@ Available preferences:
 - Toggle: **Remember the last selected blog in the popup**
 - Toggle: **Show the comment field**
 - Toggle: **Enable integration with Quick Tags** – Shows tag bundle shortcuts using data from *Quick Tags*
+- Toggle: **Suggest tags from the post being reblogged** - Shows tag suggestion shortcuts consisting of the post's tags, author, original author, and post type
 - Toggle: **Show the tags field**
-- Toggle: **Suggest tags from the post being reblogged** - If enabled, suggests tags when typing in the tags field; the post's tags, post author, original post author, and post type will be suggested
 - Text field: **Reblog tag** - If set, automatically tags all posts reblogged through Quick Reblog with this tag
 - Text field: **Queue tag** - If set, automatically tags all posts queued through Quick Reblog with this tag
 - Toggle: **Remember which posts I've already reblogged** – If enabled, registers root post IDs when reblogging posts, and turns the reblog button green on every instance of those posts
@@ -437,3 +439,4 @@ Available preferences:
   - Option: **50%**
   - Option: **75%**
   - Option: **100%** (default)
+- Toggle: **Enable on Tumblr TV**
