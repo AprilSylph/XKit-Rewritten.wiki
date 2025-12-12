@@ -388,7 +388,7 @@ Asks can be trimmed, but trimmed asks will display incorrectly on blog themes.
 This script is a collection of options which subtly change aspects of the Tumblr interface. It does nothing if none of its preferences are enabled.
 
 Available preferences:
-- Toggle: **Restore links to individual posts in the post header**
+- Toggle: **Move post permalinks back to attributed blognames**
 - Toggle: **Make the “Create” button start a new text post**
 - Toggle: **Use a slim layout for filtered posts**
 - Toggle: **Highlight contributed content on reblogs**
