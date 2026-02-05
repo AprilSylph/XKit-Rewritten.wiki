@@ -318,6 +318,17 @@ Available preferences:
 
 <br/>
 
+## Sidebar Blogs
+> Always show your blogs in the sidebar
+
+This script moves your blogs from the "Account" submenu to the top level of the desktop site navigation, making it possible to view and reorder your blogs with fewer clicks.
+
+When the browser window is too small to show full-size navigation items, this script will instead simply add icon shortcuts to your blogs in the same spot in the main navigation, which cannot be reordered. To reorder your blogs in this mode, use the "Account" popover as before.
+
+This script does not allow reordering blogs on a touchscreen.
+
+<br/>
+
 ## Tag Replacer
 > Replace old tags in bulk
 
