@@ -104,6 +104,8 @@ Available preferences:
 
 Adds a button to the sidebar which, when clicked, will fetch your account's action limit data and display it to you in a table. This includes everything with a per-day per-account limit, such as new posts, new blogs, and uploaded media.
 
+*No preferences available for this feature.*
+
 <br/>
 
 ## Mass Deleter
@@ -114,6 +116,8 @@ Adds a button to the sidebar on your blogs' drafts and queue pages.
 On drafts pages, clicking the button will prompt you to enter a date to delete drafts up to. Once confirmed, all drafts on that blog will be gathered, and qualifying drafts will then be deleted in batches of 100.
 
 On queue pages, clicking the button will ask to confirm that you want to clear your queue. If confirmed, all queued posts on that blog will be gathered, and then deleted in batches of 100. While scheduled posts do appear on the queue page, they are ignored.
+
+*No preferences available for this feature.*
 
 <br/>
 
@@ -126,6 +130,8 @@ There is a confirmation prompt after you submit your criteria, allowing you to d
 
 If confirmed, all published posts matching your criteria will be fetched via the Tumblr API, and then made private in batches of 100.
 
+*No preferences available for this feature.*
+
 <br/>
 
 ## Mass Unliker
@@ -135,12 +141,16 @@ Adds a button to the sidebar on the Likes page which, when clicked, prompts you 
 
 Because the fetch process is not perfect, this utility may have to be run multiple times to truly clear an account's likes. Additionally, due to how Tumblr counts likes, you may not end up with a like count of zero, even if your likes page becomes devoid of posts.
 
+*No preferences available for this feature.*
+
 <br/>
 
 ## Mirror Posts
 > Back up posts to public archives
 
 Adds a "Mirror this post" button to posts' meatball menus. Clicking it will open a modal which allows you to choose between backing the post up via archive.today or the WayBack Machine.
+
+*No preferences available for this feature.*
 
 <br/>
 
@@ -182,12 +192,16 @@ Available preferences:
 
 Adds a "Block notifications" button to your posts' meatball menus. Blocking a post's notifications will hide all notifications for all instances of that post on your activity page, with no indication they were hidden. To unblock a post's notifications, find the post again and use the "Unblock notifications" meatball menu button.
 
+*No preferences available for this feature.*
+
 <br/>
 
 ## Open In Tabs
 > Open links and blogs in new tabs
 
 Disables the on-dashboard blog view and instead opens all links that could even roughly be considered "external" in a new tab.
+
+*No preferences available for this feature.*
 
 <br/>
 
@@ -296,6 +310,8 @@ Available preferences:
 
 Adds a reverse version of Tumblr's scroll to top button. Clicking it will scroll the page down until there are no more posts to load, making it easy to load all posts on queue and drafts pages, provided endless scrolling is enabled.
 
+*No preferences available for this feature.*
+
 <br/>
 
 ## Seen Posts
@@ -331,6 +347,8 @@ When the browser window is too small to show full-size navigation items, this fe
 
 This feature does not allow reordering blogs on a touchscreen.
 
+*No preferences available for this feature.*
+
 <br/>
 
 ## Tag Replacer
@@ -343,6 +361,8 @@ Only one tag can be replaced at a time. Any commas in the "remove this tag" fiel
 You can specify zero, one, or more tags to replace the tag with. It is possible to replace a tag with itself. You'll be given a summary of what will happen before you give the final confirmation.
 
 Once confirmed, all public published posts on the selected blog with the given tag will be fetched. Then, they will be processed in batches of 100 via the Mass Post Editor API. Since adding tags and deleting tags cannot be done simultaneously this way, replacing a tag will process the batch twice: first to add new tags, then to delete old tags.
+
+*No preferences available for this feature.*
 
 <br/>
 
@@ -394,6 +414,8 @@ Only posts stored in Tumblr's Neue Post Format (NPF) can be reliably trimmed. Fo
 All posts made from the mobile Tumblr apps since ~2018 are NPF, as are all posts made with the [new post editor on web](https://tumblr.zendesk.com/hc/en-us/articles/360010901913-Using-the-Neue-Post-Format#webnpf). All reblogs of NPF posts are NPF by default, regardless of the method used. However, _editing_ a reblog of an NPF post using Tumblr's legacy post editor, or a previous version of XKit, will result in the post being stored in the legacy post format instead. Once a reblog is stored in the legacy post format, all downstream reblogs are also legacy.
 
 Asks can be trimmed, but trimmed asks will display incorrectly on blog themes.
+
+*No preferences available for this feature.*
 
 <br/>
 
