@@ -1,13 +1,17 @@
-XKit Rewritten is a bundled collection of features, none of which are enabled by default.
+XKit Rewritten is a bundled collection of features which modify the Tumblr dashboard.
 
-This page details the behaviour of each one.
+These features are modular, meaning you can enable as many or as few of them as you wish.
 
----
+All features are disabled by default; each one of them is opt-in.
+
+This page lists what each feature does, how to use them, and which aspects of them can be configured.
+
+<br/>
 
 ## AccessKit
 > Accessibility options for Tumblr
 
-This script is a collection of accessibility tweaks for the Tumblr dashboard. With all options disabled, it does nothing.
+A collection of accessibility tweaks for the Tumblr dashboard. With all options disabled, it does nothing.
 
 Available preferences:
 - Toggle: **Pause GIFs until they are hovered over**
@@ -30,7 +34,7 @@ Available preferences:
 ## Anti-Capitalism
 > Hide advertisement containers
 
-This script hides ad containers and the "Sponsored" section in the sidebar. While it *hides* ads, it does not *block* anything; it is intended to be complimentary to [Tumblr Premium](https://www.tumblr.com/premium) or a wide-spectrum blocker such as [uBlock Origin](https://github.com/gorhill/ublock#readme) or [uBlock Origin Lite](https://github.com/uBlockOrigin/uBOL-home#readme).
+Hides ad containers and the "Sponsored" section in the sidebar. While it *hides* ads, it does not *block* anything; it is intended to be complimentary to [Tumblr Premium](https://www.tumblr.com/premium) or a wide-spectrum blocker such as [uBlock Origin](https://github.com/gorhill/ublock#readme) or [uBlock Origin Lite](https://github.com/uBlockOrigin/uBOL-home#readme).
 
 Available preferences:
 - Toggle: **Hide Blazed posts**
@@ -40,7 +44,7 @@ Available preferences:
 ## Classic Footer
 > See the total note count on posts
 
-This script rearranges the post footer to be more reminiscient of its pre-2025 layout, with a single combined note count in the left corner and all the engagement buttons (Share, Reply, Reblog, Like) in a group on the right.
+Rearranges the post footer to be more reminiscient of its pre-2025 layout, with a single combined note count in the left corner and all the engagement buttons (Share, Reply, Reblog, Like) in a group on the right.
 
 Available preferences:
 - Toggle: **Turn reblog buttons back into links**
@@ -52,7 +56,7 @@ Available preferences:
 ## Classic Search
 > Go to tagged pages more easily
 
-This script changes the behaviour of Tumblr's search bar to go to `/tagged/` pages by default, rather than `/search/`.  
+Changes the behaviour of Tumblr's search bar to go to `/tagged/` pages by default, rather than `/search/`.  
 It does not change the behaviour of the dropdown that appears when typing, or any of its items.
 
 Available preferences:
@@ -63,7 +67,7 @@ Available preferences:
 ## CleanFeed
 > Browse safely in public
 
-This script hides visual media (images and video) on posts until the media is hovered over.
+Hides visual media (images and video) on posts until the media is hovered over.
 
 Available preferences:
 - Selection: **Hide media from:**
@@ -77,7 +81,7 @@ Available preferences:
 ## Collapsed Queue
 > Shorten posts in your queue or drafts
 
-This script limits the height of posts on queue pages - making the post content scrollable - to make it easier to rearrange the queue post order.
+Limits the height of posts on queue pages - making the post content scrollable - to make it easier to rearrange the queue post order.
 
 Available preferences:
 - Toggle: **Run on the queue page**
@@ -88,7 +92,7 @@ Available preferences:
 ## Hide Avatars
 > Disappear avatars of specified blogs
 
-This script makes user avatars invisible on a blogname basis.
+Makes user avatars invisible on a blogname basis.
 
 Available preferences:
 - Text field: **Blognames (comma-separated)**
@@ -98,14 +102,14 @@ Available preferences:
 ## Limit Checker
 > Check post limit and more
 
-This script adds a button to the sidebar which, when clicked, will fetch your account's action limit data and display it to you in a table. This includes everything with a per-day per-account limit, such as new posts, new blogs, and uploaded media.
+Adds a button to the sidebar which, when clicked, will fetch your account's action limit data and display it to you in a table. This includes everything with a per-day per-account limit, such as new posts, new blogs, and uploaded media.
 
 <br/>
 
 ## Mass Deleter
 > Delete drafts or clear your queue
 
-This script adds a button to the sidebar on your blogs' drafts and queue pages.
+Adds a button to the sidebar on your blogs' drafts and queue pages.
 
 On drafts pages, clicking the button will prompt you to enter a date to delete drafts up to. Once confirmed, all drafts on that blog will be gathered, and qualifying drafts will then be deleted in batches of 100.
 
@@ -116,7 +120,7 @@ On queue pages, clicking the button will ask to confirm that you want to clear y
 ## Mass Privater
 > Unpublish posts by time range or tag
 
-This script adds a button to the sidebar on your blogs' admin views which, when clicked, will prompt you to enter criteria for which posts you would like to make private. You can choose which blog to affect, a "before" date/time, and optionally enter tags to query by.
+Adds a button to the sidebar on your blogs' admin views which, when clicked, will prompt you to enter criteria for which posts you would like to make private. You can choose which blog to affect, a "before" date/time, and optionally enter tags to query by.
 
 There is a confirmation prompt after you submit your criteria, allowing you to double-check your choices.
 
@@ -127,7 +131,7 @@ If confirmed, all published posts matching your criteria will be fetched via the
 ## Mass Unliker
 > Clear your likes
 
-This script adds a button to the sidebar on the Likes page which, when clicked, prompts you to clear your likes. If confirmed, all your likes will be fetched via the Tumblr API and then unliked one at a time, at a maximum rate of 1 per second.
+Adds a button to the sidebar on the Likes page which, when clicked, prompts you to clear your likes. If confirmed, all your likes will be fetched via the Tumblr API and then unliked one at a time, at a maximum rate of 1 per second.
 
 Because the fetch process is not perfect, this utility may have to be run multiple times to truly clear an account's likes. Additionally, due to how Tumblr counts likes, you may not end up with a like count of zero, even if your likes page becomes devoid of posts.
 
@@ -136,14 +140,14 @@ Because the fetch process is not perfect, this utility may have to be run multip
 ## Mirror Posts
 > Back up posts to public archives
 
-This script adds a "Mirror this post" button to posts' meatball menus. Clicking it will open a modal which allows you to choose between backing the post up via archive.today or the WayBack Machine.
+Adds a "Mirror this post" button to posts' meatball menus. Clicking it will open a modal which allows you to choose between backing the post up via archive.today or the WayBack Machine.
 
 <br/>
 
 ## Mutual Checker
 > See who follows you back
 
-This script adds an icon in front of the post author's username on posts if the user is both followed by you and follows your primary blog.
+Adds an icon in front of the post author's username on posts if the user is both followed by you and follows your primary blog.
 
 Available preferences:
 - Toggle: **Only show posts from mutuals on the dashboard**
@@ -154,7 +158,7 @@ Available preferences:
 ## No Recommended
 > Focus only on what you follow
 
-This script is a collection of options for removing recommended content. With all options disabled, it does nothing.
+A collection of options for removing recommended content. With all options disabled, it does nothing.
 
 Most recommended posts that are injected into the Following feed can be disabled in your [dashboard settings](https://www.tumblr.com/settings/dashboard#in-your-orbit-toggle).
 
@@ -176,21 +180,21 @@ Available preferences:
 ## NotificationBlock
 > Hide activity about a post
 
-This script adds a "Block notifications" button to your posts' meatball menus. Blocking a post's notifications will hide all notifications for all instances of that post on your activity page, with no indication they were hidden. To unblock a post's notifications, find the post again and use the "Unblock notifications" meatball menu button.
+Adds a "Block notifications" button to your posts' meatball menus. Blocking a post's notifications will hide all notifications for all instances of that post on your activity page, with no indication they were hidden. To unblock a post's notifications, find the post again and use the "Unblock notifications" meatball menu button.
 
 <br/>
 
 ## Open In Tabs
 > Open links and blogs in new tabs
 
-This script disables the on-dashboard blog view and instead opens all links that could even roughly be considered "external" in a new tab.
+Disables the on-dashboard blog view and instead opens all links that could even roughly be considered "external" in a new tab.
 
 <br/>
 
 ## Painter
 > Add colour to your dashboard posts
 
-This script adds coloured borders to posts depending on the criteria the post fits.
+Adds coloured borders to posts depending on the criteria the post fits.
 
 Available preferences:
 - Colour: **Own post colour**
@@ -206,7 +210,7 @@ Available preferences:
 ## Panorama
 > Widescreen dashboard
 
-This script changes the layout of the Tumblr web interface to fill all available horizontal space. It only takes effect on the site's desktop layout.
+Changes the layout of the Tumblr web interface to fill all available horizontal space. It only takes effect on the site's desktop layout.
 
 Available preferences:
 - Toggle: **Widen the main post column**
@@ -227,7 +231,7 @@ Available preferences:
 ## PostBlock
 > Disappear all instances of a post
 
-This script adds a "Block this post" button to posts' meatball menus. Blocking a post will hide all instances of it, including reblogs, with no indication.
+Adds a "Block this post" button to posts' meatball menus. Blocking a post will hide all instances of it, including reblogs, with no indication.
 
 Available preferences:
 - Embedded page: **Manage blocked posts** – Displays your blocked post IDs (listed oldest-first) with per-ID unblock buttons.
@@ -237,7 +241,7 @@ Available preferences:
 ## Quick Reblog
 > Reblog posts with a single click
 
-This script adds a small post form next to reblog buttons on posts, when the reblog button is hovered over.
+Adds a small reblog form next to reblog buttons on posts, when the reblog button is hovered over.
 
 Available preferences:
 - Selection: **Popup position**
@@ -262,9 +266,9 @@ Available preferences:
 ## Quick Tags
 > Add tags to posts more easily
 
-This script adds a button to your posts and the post editor which allows you to add bundles of tags in a single click.
+Adds a button to your posts and the post editor which allows you to add bundles of tags in a single click.
 
-This script does not need to be enabled for *Quick Reblog* to use its data.
+This feature does not need to be enabled for *Quick Reblog* to use its data.
 
 Available preferences:
 - Text field: **Original post tag** - Set a tag to automatically add when creating a new post
@@ -277,9 +281,9 @@ Available preferences:
 ## Quote Replies
 > Reply to reply notifications
 
-This script adds a button to each reply notification. When clicked, it will draft a new post quoting that reply, and then open the edit form for that draft.
+Adds a button to each reply notification which, when clicked, will draft a new post quoting that reply, and then open the edit form for that draft.
 
-Optionally, you can set the script to instead open the draft in a new tab. This requires pop-ups from Tumblr to be allowed; if a new tab cannot be opened, the script will simply give you a notification that the draft was created.
+Optionally, you can set the feature to instead open the draft in a new tab. This requires pop-ups from Tumblr to be allowed; if a new tab cannot be opened, the feature will simply give you a notification that the draft was created.
 
 Available preferences:
 - Toggle: **Automatically tag the quoted user**
@@ -290,14 +294,14 @@ Available preferences:
 ## Scroll to Bottom
 > Load ALL the posts!
 
-This script adds a reverse version of Tumblr's scroll to top button. Clicking it will scroll the page down until there are no more posts to load, making it easy to load all posts on queue and drafts pages, provided endless scrolling is enabled.
+Adds a reverse version of Tumblr's scroll to top button. Clicking it will scroll the page down until there are no more posts to load, making it easy to load all posts on queue and drafts pages, provided endless scrolling is enabled.
 
 <br/>
 
 ## Seen Posts
 > Dim the posts you've seen already
 
-This script remembers posts on the dashboard and adds a semi-transparent effect if the post has been seen before.
+Remembers posts on the dashboard and adds a semi-transparent effect if the post has been seen before.
 
 Available preferences:
 - Toggle: **Only dim avatars on seen posts**
@@ -308,7 +312,7 @@ Available preferences:
 ## Show Originals
 > Add an “Original Posts” tab to your timelines
 
-This script adds controls to the top of the dashboard, the blog subscriptions timeline, and blog views which allow you to switch between viewing all posts or only original posts.
+Adds controls to the top of the dashboard, the blog subscriptions timeline, and blog views which allow you to switch between viewing all posts or only original posts.
 
 Available preferences:
 - Toggle: **Always show my own reblogs**
@@ -321,18 +325,18 @@ Available preferences:
 ## Sidebar Blogs
 > Always show your blogs in the sidebar
 
-This script moves your blogs from the "Account" submenu to the top level of the desktop site navigation, making it possible to view and reorder your blogs with fewer clicks.
+Moves your blogs from the "Account" submenu to the top level of the desktop site navigation, making it possible to view and reorder your blogs with fewer clicks.
 
-When the browser window is too small to show full-size navigation items, this script will instead simply add icon shortcuts to your blogs in the same spot in the main navigation, which cannot be reordered. To reorder your blogs in this mode, use the "Account" popover as before.
+When the browser window is too small to show full-size navigation items, this feature will instead simply add icon shortcuts to your blogs in the same spot in the main navigation, which cannot be reordered. To reorder your blogs in this mode, use the "Account" popover as before.
 
-This script does not allow reordering blogs on a touchscreen.
+This feature does not allow reordering blogs on a touchscreen.
 
 <br/>
 
 ## Tag Replacer
 > Replace old tags in bulk
 
-This script adds a button to the sidebar which, when clicked, prompts you to replace a tag on a given blog.
+Adds a button to the sidebar which, when clicked, prompts you to replace a tag on a given blog.
 
 Only one tag can be replaced at a time. Any commas in the "remove this tag" field will be ignored.
 
@@ -345,7 +349,7 @@ Once confirmed, all public published posts on the selected blog with the given t
 ## Tag Tracking+
 > Unread counts on followed tags
 
-This script lists your followed tags in the sidebar with unread counts. On `/tagged/` pages for tags you follow, it will remember the newest post it's seen and use that to determine if posts are unread, so it will be inaccurate if you are not using the "Latest" view.
+Lists your followed tags in the sidebar with unread counts. On `/tagged/` pages for tags you follow, it will remember the newest post it's seen and use that to determine if posts are unread, so it will be inaccurate if you are not using the "Latest" view.
 
 Available preferences:
 - Toggle: **Only show tags with new posts in the sidebar**
@@ -355,7 +359,7 @@ Available preferences:
 ## Themed Posts
 > Use users' theme colors for posts
 
-This script changes the palette of posts to match the blog's palette.
+Changes the palette of posts to match the blog's palette.
 
 Available preferences:
 - Toggle: **Theme every reblog trail item individually**
@@ -370,7 +374,7 @@ Available preferences:
 ## TimeFormat
 > Reformat Tumblr's timestamps
 
-This script allows you to apply [Moment.js formatting](https://momentjs.com/docs/#/displaying/format/) to Tumblr's timestamps on posts, reblogs, and notes. You can enable Tumblr's timestamps in your [dashboard settings](https://www.tumblr.com/settings/dashboard).
+Allows you to apply [Moment.js formatting](https://momentjs.com/docs/#/displaying/format/) to Tumblr's timestamps on posts, reblogs, and notes. You can enable Tumblr's timestamps in your [dashboard settings](https://www.tumblr.com/settings/dashboard).
 
 Available preferences:
 - Text field: **Format** - Moment.js formatting syntax. Uses ISO 8601 format if set to nothing.
@@ -381,7 +385,7 @@ Available preferences:
 ## Trim Reblogs
 > Trim threads after posting or drafting
 
-This script adds a control button to your posts which allows removal of individual reblog trail items. (It does **not** appear in the editor.)
+Adds a control button to your posts which allows removal of individual reblog trail items. (It does **not** appear in the editor.)
 
 When the button is clicked, a modal is opened that lets you pick which reblog trail items to remove. It will not allow trimming if the action would result in an empty post.
 
@@ -396,7 +400,7 @@ Asks can be trimmed, but trimmed asks will display incorrectly on blog themes.
 ## Tweaks
 > Miscellaneous dashboard options
 
-This script is a collection of options which subtly change aspects of the Tumblr interface. It does nothing if none of its preferences are enabled.
+A collection of options which subtly change aspects of the Tumblr interface. It does nothing if none of its preferences are enabled.
 
 Available preferences:
 - Toggle: **Restore links to individual posts in the post header**
@@ -426,7 +430,7 @@ Available preferences:
 ## Vanilla Audio
 > Use the browser's controls for audio
 
-This script hides the play button on audio blocks in posts, and inserts a browser-native audio player underneath. The appearance of this player varies between browsers.
+Hides the play button on audio blocks in posts, and inserts a browser-native audio player underneath. The appearance of this player varies between browsers.
 
 Available preferences:
 - Selection: **Default Volume**
@@ -441,7 +445,7 @@ Available preferences:
 ## Vanilla Video
 > Use the browser's controls for video
 
-This script hides Tumblr's video player and inserts a browser-native video player in its place, with controls shown and autoplay disabled. The appearance of this player varies between browsers.
+Hides Tumblr's video player and inserts a browser-native video player in its place, with controls shown and autoplay disabled. The appearance of this player varies between browsers.
 
 Available preferences:
 - Selection: **Default Volume**
@@ -451,3 +455,5 @@ Available preferences:
   - Option: **75%**
   - Option: **100%** (default)
 - Toggle: **Enable on Tumblr TV**
+
+<br/>
