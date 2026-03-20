@@ -148,7 +148,7 @@ Because the fetch process is not perfect, this utility may have to be run multip
 ## Mirror Posts
 > Back up posts to public archives
 
-Adds a "Mirror this post" button to posts' meatball menus. Clicking it will open a modal which allows you to choose between backing the post up via archive.today or the WayBack Machine.
+Adds a "Mirror this post" button to posts' meatball menus. Clicking this button will open the [Internet Archive Wayback Machine](https://web.archive.org/save) in a new tab, with its form prefilled with the post's URL.
 
 *No preferences available for this feature.*
 
@@ -328,7 +328,7 @@ Available preferences:
 ## Show Originals
 > Add an “Original Posts” tab to your timelines
 
-Adds controls to the top of the dashboard, the blog subscriptions timeline, and blog views which allow you to switch between viewing all posts or only original posts.
+Adds controls to the top of the dashboard and blog views which allow you to switch between viewing all posts or only original posts.
 
 Available preferences:
 - Toggle: **Always show my own reblogs**
@@ -452,7 +452,7 @@ Available preferences:
 ## Vanilla Audio
 > Use the browser's controls for audio
 
-Hides the play button on audio blocks in posts, and inserts a browser-native audio player underneath. The appearance of this player varies between browsers.
+Hides the play button on audio blocks in posts, and inserts a browser-native audio player underneath.
 
 Available preferences:
 - Selection: **Default Volume**
