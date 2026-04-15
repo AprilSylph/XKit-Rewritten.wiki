@@ -15,7 +15,7 @@ A collection of accessibility tweaks for the Tumblr dashboard. With all options 
 
 Available preferences:
 - Toggle: **Pause GIFs until they are hovered over**
-- Selection: **Download paused GIFs:**
+- Selection: **Download paused GIFs**
   - Option: **immediately** (default)
   - Option: **when hovered**
 - Toggle: **De-animate the Changes/Staff Picks/etc. links carousel**
@@ -70,7 +70,7 @@ Available preferences:
 Hides visual media (images and video) on posts until the media is hovered over.
 
 Available preferences:
-- Selection: **Hide media from:**
+- Selection: **Hide media from**
   - Option: **mature posts & blogs** (default)
   - Option: **all posts**
 - Text field: **Treat these blogs as mature (comma-separated)**
@@ -174,7 +174,7 @@ Most recommended posts that are injected into the Following feed can be disabled
 
 Available preferences:
 - Toggle: **Hide experimental types of recommended posts**
-- Toggle: **Hide posts from non-joined communities in For You**
+- Toggle: **Hide posts from non-joined communities in For You and search results**
 - Toggle: **Hide the answertime banner**
 - Toggle: **Hide recommended blogs between posts**
 - Toggle: **Hide recommended tags between posts**
@@ -248,7 +248,7 @@ Available preferences:
 Adds a "Block this post" button to posts' meatball menus. Blocking a post will hide all instances of it, including reblogs, with no indication.
 
 Available preferences:
-- Embedded page: **Manage blocked posts** – Displays your blocked post IDs (listed oldest-first) with per-ID unblock buttons.
+- Custom UI: **Manage blocked posts** – Displays your blocked post IDs (listed oldest-first) with per-ID unblock buttons.
 
 <br/>
 
@@ -288,7 +288,7 @@ Available preferences:
 - Text field: **Original post tag** - Set a tag to automatically add when creating a new post
 - Text field: **Answer tag** - Set a tag to automatically add when answering an ask
 - Toggle: **Automatically tag asker when answering**
-- Embedded page: **Manage tag bundles** – Allows you to define, edit, and delete bundles of tags
+- Custom UI: **Manage tag bundles** – Allows you to define, edit, and delete bundles of tags
 
 <br/>
 
