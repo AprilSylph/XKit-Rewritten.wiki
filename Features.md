@@ -455,12 +455,7 @@ Available preferences:
 Hides the play button on audio blocks in posts, and inserts a browser-native audio player underneath.
 
 Available preferences:
-- Selection: **Default Volume**
-  - Option: **Muted**
-  - Option: **25%**
-  - Option: **50%**
-  - Option: **75%**
-  - Option: **100%** (default)
+- Percentage: **Default Volume**
 
 <br/>
 
@@ -470,12 +465,7 @@ Available preferences:
 Hides Tumblr's video player and inserts a browser-native video player in its place, with controls shown and autoplay disabled. The appearance of this player varies between browsers.
 
 Available preferences:
-- Selection: **Default Volume**
-  - Option: **Muted**
-  - Option: **25%**
-  - Option: **50%**
-  - Option: **75%**
-  - Option: **100%** (default)
+- Percentage: **Default Volume**
 - Toggle: **Enable on Tumblr TV**
 
 <br/>
