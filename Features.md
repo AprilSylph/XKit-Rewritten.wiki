@@ -333,6 +333,7 @@ Adds controls to the top of the dashboard and blog views which allow you to swit
 Available preferences:
 - Toggle: **Always show my own reblogs**
 - Toggle: **Always show reblogs with contributed content**
+- Toggle: **Always show reblogs with tags**
 - Toggle: **Always show reblogs of blogs I don't follow**
 - Text field: **Always show reblogs from these blogs (comma-separated)**
 
