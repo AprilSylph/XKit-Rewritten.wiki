@@ -15,9 +15,6 @@ A collection of accessibility tweaks for the Tumblr dashboard. With all options 
 
 Available preferences:
 - Toggle: **Pause GIFs until they are hovered over**
-- Selection: **Download paused GIFs**
-  - Option: **immediately** (default)
-  - Option: **when hovered**
 - Toggle: **De-animate the Changes/Staff Picks/etc. links carousel**
 - Toggle: **Disable layout element animations**
 - Toggle: **Make links in posts blue**
@@ -25,9 +22,6 @@ Available preferences:
 - Toggle: **Remove user-set fonts from text in posts**
 - Toggle: **Use regular-width scrollbars**
 - Toggle: **Move alt text to captions below images**
-- Selection: **Alt text mode**
-  - Option: **Show all alt text** (default)
-  - Option: **Only show image descriptions**
 
 <br/>
 
